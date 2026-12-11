@@ -33,6 +33,17 @@ Les 2 erreurs du jeu réservé sont des **erreurs prudentes** : le modèle de vi
 
 ## 2. Installation
 
+**Le plus simple : Docker** (aucune installation de Python nécessaire).
+
+```bash
+docker build -t vericlaim .
+docker run -p 8000:8000 vericlaim
+```
+
+Puis ouvrir http://localhost:8000. L'image (environ 730 Mo) contient la chaîne, l'API et l'interface, sans le modèle de vision : les dessins des cas officiels sont lus par leur légende, et les photos réelles partent en revue humaine. Les tests se lancent dans le conteneur avec `docker exec <conteneur> python -m pytest`.
+
+**Installation locale :**
+
 Prérequis : Python 3.11 ou plus récent (testé avec 3.13).
 
 ```bash
