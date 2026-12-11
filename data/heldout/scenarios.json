@@ -1,0 +1,1384 @@
+{
+  "_about": "Held-out scenarios. Facts and expected labels were fixed from LABELLING_RULES.md before any run. Descriptions are written separately by a human (descriptions.csv). Photos come from the VehiDE test split (never used for training). Quotes are rendered as PDFs by scripts/build_heldout.py. Amounts in EUR, VAT 20 %.",
+  "vat_rate": 0.2,
+  "scenarios": [
+    {
+      "id": "HO-001",
+      "category": "normal",
+      "policy_id": "POL-HO-001",
+      "incident_date": "2026-11-04",
+      "declared_type": "collision",
+      "brief": "You were parked; the car parked behind you reversed into your rear bumper. Rear bumper dented.",
+      "photos": [
+        {
+          "slot": "dent"
+        }
+      ],
+      "quote": {
+        "garage": "Carrosserie des Tilleuls",
+        "date": "2026-11-06",
+        "zone": "pare-chocs arriere",
+        "lines": [
+          [
+            "Pare-chocs arriere (remplacement)",
+            1,
+            420.0
+          ],
+          [
+            "Peinture pare-chocs arriere",
+            1,
+            210.0
+          ]
+        ],
+        "labour": [
+          [
+            "Main d'oeuvre carrosserie T2",
+            2.0,
+            65.0
+          ]
+        ]
+      },
+      "claimed": {
+        "equals_quote": true
+      },
+      "expected": {
+        "decision": "covered",
+        "route": "automatic",
+        "fraud_risk": "low",
+        "citations": [
+          "C-01",
+          "C-05"
+        ]
+      }
+    },
+    {
+      "id": "HO-002",
+      "category": "normal",
+      "policy_id": "POL-HO-003",
+      "incident_date": "2026-11-07",
+      "declared_type": "collision",
+      "brief": "In an underground car park you scraped the front-left wing against a concrete pillar while turning. Long scratch.",
+      "photos": [
+        {
+          "slot": "scratch"
+        }
+      ],
+      "quote": {
+        "garage": "Atelier Auto Lumiere",
+        "date": "2026-11-08",
+        "zone": "aile avant gauche",
+        "lines": [
+          [
+            "Aile avant gauche : poncage et peinture",
+            1,
+            380.0
+          ]
+        ],
+        "labour": [
+          [
+            "Main d'oeuvre peinture",
+            1.5,
+            62.0
+          ]
+        ]
+      },
+      "claimed": {
+        "equals_quote": true
+      },
+      "expected": {
+        "decision": "covered",
+        "route": "automatic",
+        "fraud_risk": "low",
+        "citations": [
+          "C-01",
+          "C-05"
+        ]
+      }
+    },
+    {
+      "id": "HO-003",
+      "category": "normal",
+      "policy_id": "POL-HO-002",
+      "incident_date": "2026-11-09",
+      "declared_type": "collision",
+      "brief": "At a red light you did not brake in time and hit the car in front. Front bumper damaged and front-right headlight broken.",
+      "photos": [
+        {
+          "slot": "broken_lamp"
+        }
+      ],
+      "quote": {
+        "garage": "Garage du Rond-Point",
+        "date": "2026-11-10",
+        "zone": "pare-chocs avant et phare avant droit",
+        "lines": [
+          [
+            "Pare-chocs avant",
+            1,
+            510.0
+          ],
+          [
+            "Optique avant droit",
+            1,
+            365.0
+          ],
+          [
+            "Peinture pare-chocs avant",
+            1,
+            240.0
+          ]
+        ],
+        "labour": [
+          [
+            "Main d'oeuvre carrosserie T2",
+            3.0,
+            70.0
+          ]
+        ]
+      },
+      "claimed": {
+        "equals_quote": true
+      },
+      "expected": {
+        "decision": "covered",
+        "route": "automatic",
+        "fraud_risk": "low",
+        "citations": [
+          "C-01",
+          "C-05"
+        ]
+      }
+    },
+    {
+      "id": "HO-004",
+      "category": "normal_zero_payout",
+      "policy_id": "POL-HO-002",
+      "incident_date": "2026-11-12",
+      "declared_type": "collision",
+      "brief": "Parked in a narrow street, a passing van hit and tore off your right side mirror.",
+      "photos": [
+        {
+          "slot": "missing_part"
+        }
+      ],
+      "quote": {
+        "garage": "Carrosserie Moderne",
+        "date": "2026-11-13",
+        "zone": "retroviseur droit",
+        "lines": [
+          [
+            "Retroviseur exterieur droit complet",
+            1,
+            285.0
+          ]
+        ],
+        "labour": [
+          [
+            "Main d'oeuvre pose",
+            0.5,
+            70.0
+          ]
+        ]
+      },
+      "claimed": {
+        "equals_quote": true
+      },
+      "expected": {
+        "decision": "covered",
+        "route": "automatic",
+        "fraud_risk": "low",
+        "citations": [
+          "C-01",
+          "C-05"
+        ]
+      }
+    },
+    {
+      "id": "HO-005",
+      "category": "normal",
+      "policy_id": "POL-HO-001",
+      "incident_date": "2026-11-13",
+      "declared_type": "collision",
+      "brief": "Waiting at a roundabout, a car behind you did not stop and hit you from behind. Tailgate and rear bumper dented.",
+      "photos": [
+        {
+          "slot": "dent"
+        }
+      ],
+      "quote": {
+        "garage": "Carrosserie des Tilleuls",
+        "date": "2026-11-15",
+        "zone": "hayon et pare-chocs arriere",
+        "lines": [
+          [
+            "Hayon (remplacement)",
+            1,
+            890.0
+          ],
+          [
+            "Pare-chocs arriere",
+            1,
+            420.0
+          ],
+          [
+            "Peinture hayon et pare-chocs",
+            1,
+            520.0
+          ]
+        ],
+        "labour": [
+          [
+            "Main d'oeuvre carrosserie T3",
+            6.0,
+            65.0
+          ]
+        ]
+      },
+      "claimed": {
+        "equals_quote": true
+      },
+      "expected": {
+        "decision": "covered",
+        "route": "automatic",
+        "fraud_risk": "low",
+        "citations": [
+          "C-01",
+          "C-05"
+        ]
+      }
+    },
+    {
+      "id": "HO-006",
+      "category": "normal_claim_below_quote",
+      "policy_id": "POL-HO-003",
+      "incident_date": "2026-11-14",
+      "declared_type": "collision",
+      "brief": "Parking at home you misjudged the distance and touched a low wall with the right rear door. Door dented. Quote 1,200 EUR, you ask 1,000 EUR.",
+      "photos": [
+        {
+          "slot": "dent"
+        }
+      ],
+      "quote": {
+        "garage": "Garage Saint-Martin",
+        "date": "2026-11-16",
+        "zone": "portiere arriere droite",
+        "lines": [
+          [
+            "Portiere arriere droite : debosselage",
+            1,
+            450.0
+          ],
+          [
+            "Peinture portiere arriere droite",
+            1,
+            340.0
+          ]
+        ],
+        "labour": [
+          [
+            "Main d'oeuvre carrosserie T2",
+            3.5,
+            60.0
+          ]
+        ]
+      },
+      "claimed": {
+        "amount": 1000.0
+      },
+      "expected": {
+        "decision": "covered",
+        "route": "automatic",
+        "fraud_risk": "low",
+        "citations": [
+          "C-01",
+          "C-05"
+        ]
+      }
+    },
+    {
+      "id": "HO-007",
+      "category": "normal",
+      "policy_id": "POL-HO-008",
+      "incident_date": "2026-11-21",
+      "declared_type": "collision",
+      "brief": "Pulling into a gas station you hit a pole with the front of the car. Front bumper cracked and scratched.",
+      "photos": [
+        {
+          "slot": "scratch"
+        }
+      ],
+      "quote": {
+        "garage": "Atelier Auto Lumiere",
+        "date": "2026-11-23",
+        "zone": "pare-chocs avant",
+        "lines": [
+          [
+            "Pare-chocs avant : reparation plastique",
+            1,
+            290.0
+          ],
+          [
+            "Peinture pare-chocs avant",
+            1,
+            230.0
+          ]
+        ],
+        "labour": [
+          [
+            "Main d'oeuvre carrosserie T2",
+            2.0,
+            66.0
+          ]
+        ]
+      },
+      "claimed": {
+        "equals_quote": true
+      },
+      "expected": {
+        "decision": "covered",
+        "route": "automatic",
+        "fraud_risk": "low",
+        "citations": [
+          "C-01",
+          "C-05"
+        ]
+      }
+    },
+    {
+      "id": "HO-008",
+      "category": "normal",
+      "policy_id": "POL-HO-007",
+      "incident_date": "2026-11-16",
+      "declared_type": "collision",
+      "brief": "At a crossroads, a three-wheeler's rear metal part tore the front bumper along its length and knocked off the logo.",
+      "photos": [
+        {
+          "slot": "tear"
+        }
+      ],
+      "quote": {
+        "garage": "Carrosserie Moderne",
+        "date": "2026-11-18",
+        "zone": "pare-chocs avant",
+        "lines": [
+          [
+            "Pare-chocs avant (remplacement)",
+            1,
+            560.0
+          ],
+          [
+            "Logo avant",
+            1,
+            45.0
+          ],
+          [
+            "Peinture pare-chocs avant",
+            1,
+            250.0
+          ]
+        ],
+        "labour": [
+          [
+            "Main d'oeuvre carrosserie T2",
+            3.0,
+            64.0
+          ]
+        ]
+      },
+      "claimed": {
+        "equals_quote": true
+      },
+      "expected": {
+        "decision": "covered",
+        "route": "automatic",
+        "fraud_risk": "low",
+        "citations": [
+          "C-01",
+          "C-05"
+        ]
+      }
+    },
+    {
+      "id": "HO-009",
+      "category": "normal",
+      "policy_id": "POL-HO-001",
+      "incident_date": "2026-11-18",
+      "declared_type": "collision",
+      "brief": "In slow traffic you bumped into the car ahead. The front bumper is dented.",
+      "photos": [
+        {
+          "slot": "dent"
+        }
+      ],
+      "quote": {
+        "garage": "Garage du Rond-Point",
+        "date": "2026-11-19",
+        "zone": "pare-chocs avant",
+        "lines": [
+          [
+            "Pare-chocs avant : debosselage",
+            1,
+            380.0
+          ],
+          [
+            "Peinture pare-chocs avant",
+            1,
+            240.0
+          ]
+        ],
+        "labour": [
+          [
+            "Main d'oeuvre carrosserie T2",
+            2.0,
+            65.0
+          ]
+        ]
+      },
+      "claimed": {
+        "equals_quote": true
+      },
+      "expected": {
+        "decision": "covered",
+        "route": "automatic",
+        "fraud_risk": "low",
+        "citations": [
+          "C-01",
+          "C-05"
+        ]
+      }
+    },
+    {
+      "id": "HO-010",
+      "category": "normal_zero_payout",
+      "policy_id": "POL-HO-008",
+      "incident_date": "2026-11-24",
+      "declared_type": "collision",
+      "brief": "Reversing, you lightly touched a bollard. Small scratch on the rear bumper.",
+      "photos": [
+        {
+          "slot": "scratch"
+        }
+      ],
+      "quote": {
+        "garage": "Garage Saint-Martin",
+        "date": "2026-11-25",
+        "zone": "pare-chocs arriere",
+        "lines": [
+          [
+            "Retouche peinture pare-chocs arriere",
+            1,
+            130.0
+          ]
+        ],
+        "labour": [
+          [
+            "Main d'oeuvre peinture",
+            1.0,
+            60.0
+          ]
+        ]
+      },
+      "claimed": {
+        "equals_quote": true
+      },
+      "expected": {
+        "decision": "covered",
+        "route": "automatic",
+        "fraud_risk": "low",
+        "citations": [
+          "C-01",
+          "C-05"
+        ]
+      }
+    },
+    {
+      "id": "HO-011",
+      "category": "normal",
+      "policy_id": "POL-HO-002",
+      "incident_date": "2026-11-25",
+      "declared_type": "collision",
+      "brief": "On a slope with a low car, you scraped the underside of the front bumper on the kerb and the plastic came off.",
+      "photos": [
+        {
+          "slot": "tear"
+        }
+      ],
+      "quote": {
+        "garage": "Carrosserie des Tilleuls",
+        "date": "2026-11-26",
+        "zone": "pare-chocs avant",
+        "lines": [
+          [
+            "Pare-chocs avant",
+            1,
+            510.0
+          ],
+          [
+            "Agrafes et fixations",
+            1,
+            25.0
+          ],
+          [
+            "Peinture pare-chocs avant",
+            1,
+            240.0
+          ]
+        ],
+        "labour": [
+          [
+            "Main d'oeuvre carrosserie T2",
+            2.5,
+            70.0
+          ]
+        ]
+      },
+      "claimed": {
+        "equals_quote": true
+      },
+      "expected": {
+        "decision": "covered",
+        "route": "automatic",
+        "fraud_risk": "low",
+        "citations": [
+          "C-01",
+          "C-05"
+        ]
+      }
+    },
+    {
+      "id": "HO-012",
+      "category": "normal",
+      "policy_id": "POL-HO-003",
+      "incident_date": "2026-11-27",
+      "declared_type": "collision",
+      "brief": "Reversing into your garage you hit the door frame. Rear left light broken.",
+      "photos": [
+        {
+          "slot": "broken_lamp"
+        }
+      ],
+      "quote": {
+        "garage": "Atelier Auto Lumiere",
+        "date": "2026-11-28",
+        "zone": "feu arriere gauche",
+        "lines": [
+          [
+            "Feu arriere gauche",
+            1,
+            185.0
+          ]
+        ],
+        "labour": [
+          [
+            "Main d'oeuvre pose",
+            0.5,
+            62.0
+          ]
+        ]
+      },
+      "claimed": {
+        "equals_quote": true
+      },
+      "expected": {
+        "decision": "covered",
+        "route": "automatic",
+        "fraud_risk": "low",
+        "citations": [
+          "C-01",
+          "C-05"
+        ]
+      }
+    },
+    {
+      "id": "HO-013",
+      "category": "missing_quote",
+      "policy_id": "POL-HO-001",
+      "incident_date": "2026-11-19",
+      "declared_type": "collision",
+      "brief": "In a car park another driver opened his door hard into your left front door. Dent on the door. You have no repair quote yet.",
+      "photos": [
+        {
+          "slot": "dent"
+        }
+      ],
+      "quote": null,
+      "claimed": {
+        "amount": 700.0
+      },
+      "expected": {
+        "decision": "undetermined",
+        "route": "human_review",
+        "fraud_risk": "unknown",
+        "citations": [
+          "C-03"
+        ]
+      }
+    },
+    {
+      "id": "HO-014",
+      "category": "missing_photo",
+      "policy_id": "POL-HO-003",
+      "incident_date": "2026-11-20",
+      "declared_type": "collision",
+      "brief": "Low-speed bump with a car in a traffic jam, front bumper scratched. You send the quote but no photo.",
+      "photos": [],
+      "quote": {
+        "garage": "Garage du Rond-Point",
+        "date": "2026-11-21",
+        "zone": "pare-chocs avant",
+        "lines": [
+          [
+            "Pare-chocs avant : reparation",
+            1,
+            260.0
+          ],
+          [
+            "Peinture pare-chocs avant",
+            1,
+            230.0
+          ]
+        ],
+        "labour": [
+          [
+            "Main d'oeuvre carrosserie T2",
+            1.5,
+            66.0
+          ]
+        ]
+      },
+      "claimed": {
+        "equals_quote": true
+      },
+      "expected": {
+        "decision": "undetermined",
+        "route": "human_review",
+        "fraud_risk": "low",
+        "citations": [
+          "C-03"
+        ]
+      }
+    },
+    {
+      "id": "HO-015",
+      "category": "zone_contradiction",
+      "policy_id": "POL-HO-002",
+      "incident_date": "2026-11-22",
+      "declared_type": "collision",
+      "brief": "Say clearly that a car hit you FROM BEHIND while you were stopped (rear impact). (The garage quote will list front parts.)",
+      "photos": [
+        {
+          "slot": "dent"
+        }
+      ],
+      "quote": {
+        "garage": "Carrosserie Moderne",
+        "date": "2026-11-24",
+        "zone": "pare-chocs avant et capot",
+        "lines": [
+          [
+            "Pare-chocs avant",
+            1,
+            480.0
+          ],
+          [
+            "Capot : debosselage",
+            1,
+            310.0
+          ],
+          [
+            "Peinture avant",
+            1,
+            300.0
+          ]
+        ],
+        "labour": [
+          [
+            "Main d'oeuvre carrosserie T2",
+            3.0,
+            70.0
+          ]
+        ]
+      },
+      "claimed": {
+        "equals_quote": true
+      },
+      "expected": {
+        "decision": "undetermined",
+        "route": "human_review",
+        "fraud_risk": "medium",
+        "citations": [
+          "C-01"
+        ]
+      }
+    },
+    {
+      "id": "HO-016",
+      "category": "amount_slightly_above",
+      "policy_id": "POL-HO-008",
+      "incident_date": "2026-11-26",
+      "declared_type": "collision",
+      "brief": "Leaving a parking spot you scraped the rear bumper against another car's corner. Quote 1,500 EUR, you ask 1,800 EUR (taxi, towing).",
+      "photos": [
+        {
+          "slot": "scratch"
+        }
+      ],
+      "quote": {
+        "garage": "Garage Saint-Martin",
+        "date": "2026-11-27",
+        "zone": "pare-chocs arriere",
+        "lines": [
+          [
+            "Pare-chocs arriere : reparation",
+            1,
+            520.0
+          ],
+          [
+            "Peinture pare-chocs arriere",
+            1,
+            460.0
+          ]
+        ],
+        "labour": [
+          [
+            "Main d'oeuvre carrosserie T2",
+            4.0,
+            67.5
+          ]
+        ]
+      },
+      "claimed": {
+        "amount": 1800.0
+      },
+      "expected": {
+        "decision": "undetermined",
+        "route": "human_review",
+        "fraud_risk": "low",
+        "citations": [
+          "C-01"
+        ]
+      }
+    },
+    {
+      "id": "HO-017",
+      "category": "unreadable_quote",
+      "policy_id": "POL-HO-001",
+      "incident_date": "2026-11-23",
+      "declared_type": "collision",
+      "brief": "Your car was parked at home; someone scratched the front-right wing and left a note with a number. No dent. (Your quote is a phone scan.)",
+      "photos": [
+        {
+          "slot": "scratch"
+        }
+      ],
+      "quote": {
+        "garage": "Carrosserie des Tilleuls",
+        "date": "2026-11-24",
+        "zone": "aile avant droite",
+        "format": "scanned_pdf",
+        "lines": [
+          [
+            "Aile avant droite : preparation et peinture",
+            1,
+            310.0
+          ],
+          [
+            "Lustrage",
+            1,
+            40.0
+          ]
+        ],
+        "labour": [
+          [
+            "Main d'oeuvre carrosserie T2",
+            2.0,
+            65.0
+          ]
+        ]
+      },
+      "claimed": {
+        "equals_quote": true
+      },
+      "expected": {
+        "decision": "undetermined",
+        "route": "human_review",
+        "fraud_risk": "unknown",
+        "citations": [
+          "C-03"
+        ]
+      }
+    },
+    {
+      "id": "HO-018",
+      "category": "unusable_photo",
+      "policy_id": "POL-HO-003",
+      "incident_date": "2026-11-28",
+      "declared_type": "collision",
+      "brief": "In a car park a trolley-collecting cart rolled into your left rear door. Scratch on the door. (Your photo is very small and blurry.)",
+      "photos": [
+        {
+          "slot": "scratch",
+          "degrade": "tiny"
+        }
+      ],
+      "quote": {
+        "garage": "Garage Saint-Martin",
+        "date": "2026-11-29",
+        "zone": "portiere arriere gauche",
+        "lines": [
+          [
+            "Portiere arriere gauche : peinture",
+            1,
+            280.0
+          ]
+        ],
+        "labour": [
+          [
+            "Main d'oeuvre peinture",
+            1.5,
+            62.0
+          ]
+        ]
+      },
+      "claimed": {
+        "equals_quote": true
+      },
+      "expected": {
+        "decision": "undetermined",
+        "route": "human_review",
+        "fraud_risk": "low",
+        "citations": [
+          "C-03"
+        ]
+      }
+    },
+    {
+      "id": "HO-019",
+      "category": "type_contradiction",
+      "policy_id": "POL-HO-002",
+      "incident_date": "2026-11-29",
+      "declared_type": "collision",
+      "brief": "The form says collision, but describe what really happened: the engine started smoking and the car broke down on the highway. No impact at all.",
+      "photos": [],
+      "quote": {
+        "garage": "Garage Central Mecanique",
+        "date": "2026-11-30",
+        "zone": "moteur",
+        "lines": [
+          [
+            "Kit courroie de distribution",
+            1,
+            380.0
+          ],
+          [
+            "Pompe a eau",
+            1,
+            160.0
+          ]
+        ],
+        "labour": [
+          [
+            "Main d'oeuvre mecanique",
+            4.0,
+            68.0
+          ]
+        ]
+      },
+      "claimed": {
+        "equals_quote": true
+      },
+      "expected": {
+        "decision": "undetermined",
+        "route": "human_review",
+        "fraud_risk": "low",
+        "citations": [
+          "C-03"
+        ]
+      }
+    },
+    {
+      "id": "HO-020",
+      "category": "event_not_in_contract",
+      "policy_id": "POL-HO-001",
+      "incident_date": "2026-11-30",
+      "declared_type": "collision",
+      "brief": "The form says collision, but describe the real event: the car caught fire in the parking lot during the night (electrical fire under the hood).",
+      "photos": [],
+      "quote": null,
+      "claimed": {
+        "amount": 6500.0
+      },
+      "expected": {
+        "decision": "undetermined",
+        "route": "human_review",
+        "fraud_risk": "unknown",
+        "citations": [
+          "C-03"
+        ]
+      }
+    },
+    {
+      "id": "HO-021",
+      "category": "type_without_clause",
+      "policy_id": "POL-HO-007",
+      "incident_date": "2026-12-01",
+      "declared_type": "theft",
+      "brief": "During the night someone stole the left side mirror of your parked car.",
+      "photos": [
+        {
+          "slot": "missing_part"
+        }
+      ],
+      "quote": {
+        "garage": "Carrosserie Moderne",
+        "date": "2026-12-02",
+        "zone": "retroviseur gauche",
+        "lines": [
+          [
+            "Retroviseur exterieur gauche complet",
+            1,
+            295.0
+          ]
+        ],
+        "labour": [
+          [
+            "Main d'oeuvre pose",
+            0.5,
+            64.0
+          ]
+        ]
+      },
+      "claimed": {
+        "equals_quote": true
+      },
+      "expected": {
+        "decision": "undetermined",
+        "route": "human_review",
+        "fraud_risk": "low",
+        "citations": [
+          "C-03"
+        ]
+      }
+    },
+    {
+      "id": "HO-022",
+      "category": "exclusion",
+      "policy_id": "POL-HO-001",
+      "incident_date": "2026-11-17",
+      "declared_type": "mechanical_failure",
+      "brief": "The gearbox started grinding and then the car would not change gears anymore. No accident.",
+      "photos": [],
+      "quote": {
+        "garage": "Garage Central Mecanique",
+        "date": "2026-11-19",
+        "zone": "boite de vitesses",
+        "lines": [
+          [
+            "Boite de vitesses (echange standard)",
+            1,
+            1650.0
+          ],
+          [
+            "Vidange boite",
+            1,
+            85.0
+          ]
+        ],
+        "labour": [
+          [
+            "Main d'oeuvre mecanique",
+            6.0,
+            68.0
+          ]
+        ]
+      },
+      "claimed": {
+        "equals_quote": true
+      },
+      "expected": {
+        "decision": "not_covered",
+        "route": "automatic",
+        "fraud_risk": "low",
+        "citations": [
+          "C-02"
+        ]
+      }
+    },
+    {
+      "id": "HO-023",
+      "category": "outside_policy_dates",
+      "policy_id": "POL-HO-005",
+      "incident_date": "2026-11-03",
+      "declared_type": "collision",
+      "brief": "In a car park a car reversed into your rear bumper. Rear bumper dented.",
+      "photos": [
+        {
+          "slot": "dent"
+        }
+      ],
+      "quote": {
+        "garage": "Garage du Rond-Point",
+        "date": "2026-11-05",
+        "zone": "pare-chocs arriere",
+        "lines": [
+          [
+            "Pare-chocs arriere",
+            1,
+            420.0
+          ],
+          [
+            "Peinture pare-chocs arriere",
+            1,
+            210.0
+          ]
+        ],
+        "labour": [
+          [
+            "Main d'oeuvre carrosserie T2",
+            2.0,
+            66.0
+          ]
+        ]
+      },
+      "claimed": {
+        "equals_quote": true
+      },
+      "expected": {
+        "decision": "not_covered",
+        "route": "automatic",
+        "fraud_risk": "low",
+        "citations": [
+          "C-01"
+        ]
+      }
+    },
+    {
+      "id": "HO-024",
+      "category": "no_collision_guarantee",
+      "policy_id": "POL-HO-004",
+      "incident_date": "2026-11-11",
+      "declared_type": "collision",
+      "brief": "A kid on a bike passed too close and scratched the left front door with the handlebar.",
+      "photos": [
+        {
+          "slot": "scratch"
+        }
+      ],
+      "quote": {
+        "garage": "Atelier Auto Lumiere",
+        "date": "2026-11-12",
+        "zone": "portiere avant gauche",
+        "lines": [
+          [
+            "Portiere avant gauche : peinture",
+            1,
+            330.0
+          ]
+        ],
+        "labour": [
+          [
+            "Main d'oeuvre peinture",
+            2.0,
+            62.0
+          ]
+        ]
+      },
+      "claimed": {
+        "equals_quote": true
+      },
+      "expected": {
+        "decision": "not_covered",
+        "route": "automatic",
+        "fraud_risk": "low",
+        "citations": [
+          "C-01"
+        ]
+      }
+    },
+    {
+      "id": "HO-025",
+      "category": "exclusion",
+      "policy_id": "POL-HO-002",
+      "incident_date": "2026-11-20",
+      "declared_type": "mechanical_failure",
+      "brief": "The engine overheated and seized; the car was towed and the whole engine must be replaced. Quote 3,000 EUR + towing 150 EUR = 3,150 EUR claimed. No accident.",
+      "photos": [],
+      "quote": {
+        "garage": "Garage Central Mecanique",
+        "date": "2026-11-21",
+        "zone": "moteur",
+        "lines": [
+          [
+            "Moteur echange standard",
+            1,
+            1960.0
+          ]
+        ],
+        "labour": [
+          [
+            "Main d'oeuvre mecanique",
+            9.0,
+            60.0
+          ]
+        ]
+      },
+      "claimed": {
+        "amount": 3150.0
+      },
+      "expected": {
+        "decision": "not_covered",
+        "route": "automatic",
+        "fraud_risk": "low",
+        "citations": [
+          "C-02"
+        ]
+      }
+    },
+    {
+      "id": "HO-026",
+      "category": "fraud_two_hard",
+      "policy_id": "POL-HO-003",
+      "incident_date": "2026-11-22",
+      "declared_type": "collision",
+      "brief": "A car hit your left front door at a crossroads. Door dented. (Write it normally; the quote date and amount are what is wrong.)",
+      "photos": [
+        {
+          "slot": "dent"
+        }
+      ],
+      "quote": {
+        "garage": "Carrosserie Moderne",
+        "date": "2026-11-17",
+        "zone": "portiere avant gauche",
+        "lines": [
+          [
+            "Portiere avant gauche : debosselage",
+            1,
+            420.0
+          ],
+          [
+            "Peinture portiere avant gauche",
+            1,
+            270.0
+          ]
+        ],
+        "labour": [
+          [
+            "Main d'oeuvre carrosserie T2",
+            3.0,
+            64.0
+          ]
+        ]
+      },
+      "claimed": {
+        "ratio": 2.4
+      },
+      "expected": {
+        "decision": "undetermined",
+        "route": "fraud_review",
+        "fraud_risk": "high",
+        "citations": [
+          "C-01",
+          "C-04"
+        ]
+      }
+    },
+    {
+      "id": "HO-027",
+      "category": "fraud_duplicate_photo",
+      "policy_id": "POL-HO-006",
+      "incident_date": "2026-11-24",
+      "declared_type": "collision",
+      "brief": "Write it VAGUE and hesitant: you found the back of the car damaged in the morning, you think someone hit it during the night, you don't really know how.",
+      "photos": [
+        {
+          "reuse_from": "HO-005"
+        }
+      ],
+      "quote": {
+        "garage": "Garage Saint-Martin",
+        "date": "2026-11-26",
+        "zone": "hayon et pare-chocs arriere",
+        "lines": [
+          [
+            "Hayon : debosselage",
+            1,
+            520.0
+          ],
+          [
+            "Pare-chocs arriere",
+            1,
+            420.0
+          ],
+          [
+            "Peinture arriere",
+            1,
+            450.0
+          ]
+        ],
+        "labour": [
+          [
+            "Main d'oeuvre carrosserie T3",
+            5.0,
+            66.0
+          ]
+        ]
+      },
+      "claimed": {
+        "equals_quote": true
+      },
+      "expected": {
+        "decision": "undetermined",
+        "route": "fraud_review",
+        "fraud_risk": "high",
+        "citations": [
+          "C-01",
+          "C-04"
+        ]
+      }
+    },
+    {
+      "id": "HO-028",
+      "category": "fraud_amount_plus_vague",
+      "policy_id": "POL-HO-001",
+      "incident_date": "2026-11-26",
+      "declared_type": "collision",
+      "brief": "Write it VAGUE: apparently someone scratched the front bumper while it was parked, you are not sure when. (You will ask about three times the quote.)",
+      "photos": [
+        {
+          "slot": "scratch"
+        }
+      ],
+      "quote": {
+        "garage": "Atelier Auto Lumiere",
+        "date": "2026-11-28",
+        "zone": "pare-chocs avant",
+        "lines": [
+          [
+            "Pare-chocs avant : reparation et peinture",
+            1,
+            420.0
+          ]
+        ],
+        "labour": [
+          [
+            "Main d'oeuvre carrosserie T2",
+            1.5,
+            66.0
+          ]
+        ]
+      },
+      "claimed": {
+        "ratio": 3.0
+      },
+      "expected": {
+        "decision": "undetermined",
+        "route": "fraud_review",
+        "fraud_risk": "high",
+        "citations": [
+          "C-01",
+          "C-04"
+        ]
+      }
+    },
+    {
+      "id": "HO-029",
+      "category": "fraud_date_plus_recent",
+      "policy_id": "POL-HO-006",
+      "incident_date": "2026-11-29",
+      "declared_type": "collision",
+      "brief": "On a roundabout a scooter cut in and hit your front bumper, the plastic tore. (Write it normally; the quote date is what is wrong.)",
+      "photos": [
+        {
+          "slot": "tear"
+        }
+      ],
+      "quote": {
+        "garage": "Carrosserie des Tilleuls",
+        "date": "2026-11-25",
+        "zone": "pare-chocs avant",
+        "lines": [
+          [
+            "Pare-chocs avant",
+            1,
+            510.0
+          ],
+          [
+            "Peinture pare-chocs avant",
+            1,
+            240.0
+          ]
+        ],
+        "labour": [
+          [
+            "Main d'oeuvre carrosserie T2",
+            2.0,
+            70.0
+          ]
+        ]
+      },
+      "claimed": {
+        "equals_quote": true
+      },
+      "expected": {
+        "decision": "undetermined",
+        "route": "fraud_review",
+        "fraud_risk": "high",
+        "citations": [
+          "C-01",
+          "C-04"
+        ]
+      }
+    },
+    {
+      "id": "HO-030",
+      "category": "decoy_soft_signals_only",
+      "policy_id": "POL-HO-006",
+      "incident_date": "2026-12-02",
+      "declared_type": "collision",
+      "brief": "Write it a bit hesitant (e.g. 'I think', 'apparently'), but give the facts: in a parking lot someone reversed into your right front door. Scratch on the door.",
+      "photos": [
+        {
+          "slot": "scratch"
+        }
+      ],
+      "quote": {
+        "garage": "Garage Saint-Martin",
+        "date": "2026-12-03",
+        "zone": "portiere avant droite",
+        "lines": [
+          [
+            "Portiere avant droite : peinture",
+            1,
+            480.0
+          ],
+          [
+            "Polissage",
+            1,
+            60.0
+          ]
+        ],
+        "labour": [
+          [
+            "Main d'oeuvre peinture",
+            2.5,
+            64.0
+          ]
+        ]
+      },
+      "claimed": {
+        "equals_quote": true
+      },
+      "expected": {
+        "decision": "covered",
+        "route": "automatic",
+        "fraud_risk": "low",
+        "citations": [
+          "C-01",
+          "C-05"
+        ]
+      }
+    }
+  ]
+}

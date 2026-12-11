@@ -1,0 +1,11 @@
+# Held-out set frozen before its first evaluation run (2026-12-11T10:14Z)
+# sha256 of the inputs, labels and rules; any later change is visible.
+0d3442a04815a224ef749e2da18c8e174d6df2e276e9b608174526d096d844d0 *data/heldout/descriptions.csv
+6a58615636bc0fc458d5702324d2fa16160dc9cc9a8e89d0053ff1b11a4c7c9b *data/heldout/scenarios.json
+e7a1ab44e226cbb1d0cb7cc88982cdeb7438212596438b23707ed94f77552fb1 *data/heldout/expected-results.json
+270d1fb6b44da59c2cdce761268079b03cedf4c6980286ae252f1e924a770349 *data/heldout/claims.json
+43a99c6ba87048970309a4051aa06da5ff75170377db85587ddbde8d99f12174 *data/heldout/LABELLING_RULES.md
+9b611674f40c6310e475aa5371e28e5b19d00c8c154401adb3c9cf20e0f4079f *vericlaim/config.py
+d4e0d19bd2410c2755e088c8b1212784c8b2116011f897fbbe00211386476e8c *vericlaim/lexicon.py
+77f6b8d16f765ed93d95536cd591ca9189ed2884c3cb6a4a70cec958562166c9 *vericlaim/arbiter.py
+7b3b62b6d1d91832e3cb7dc6d6652be225ec753e0e3341befdf4e34d2992fabe *vericlaim/fraud.py

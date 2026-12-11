@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VeriClaim - évaluation</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body data-page="metrics">
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="index.html"><svg width="24" height="24" viewBox="0 0 26 26" aria-hidden="true"><rect x="1" y="1" width="24" height="24" rx="6" fill="none" stroke="#7C9CFF" stroke-width="2"/><path d="M7 13.5l4 4 8-9" fill="none" stroke="#E7EAF0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>VeriClaim</a>
+    <nav class="nav" aria-label="Navigation">
+        <a href="index.html">Dossiers</a>
+        <a href="claim.html">Analyse</a>
+        <a href="submit.html">Déclarer un sinistre</a>
+        <a href="metrics.html" aria-current="page">Évaluation</a>
+    </nav>
+    <span class="status" id="status" role="status"><span class="dot"></span>Connexion…</span>
+  </div>
+</header>
+<main class="page">
+  <div class="head">
+    <div>
+      <h1>Évaluation</h1>
+      <p id="metrics-sub">Mesures produites par <span class="mono">scripts/evaluate.py</span>.</p>
+    </div>
+    <nav style="display:flex;gap:8px" aria-label="Jeu mesuré">
+      <a class="chip" href="metrics.html?set=dev" style="display:inline-flex;align-items:center;text-decoration:none">Cas officiels</a>
+      <a class="chip" href="metrics.html?set=heldout" style="display:inline-flex;align-items:center;text-decoration:none">Jeu réservé</a>
+    </nav>
+  </div>
+  <div id="metrics" class="stack" style="gap:20px"><div class="notice">Chargement des mesures…</div></div>
+</main>
+</body>
+</html>

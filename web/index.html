@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VeriClaim - dossiers</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body data-page="queue">
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="index.html"><svg width="24" height="24" viewBox="0 0 26 26" aria-hidden="true"><rect x="1" y="1" width="24" height="24" rx="6" fill="none" stroke="#7C9CFF" stroke-width="2"/><path d="M7 13.5l4 4 8-9" fill="none" stroke="#E7EAF0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>VeriClaim</a>
+    <nav class="nav" aria-label="Navigation">
+        <a href="index.html" aria-current="page">Dossiers</a>
+        <a href="claim.html">Analyse</a>
+        <a href="submit.html">Déclarer un sinistre</a>
+        <a href="metrics.html">Évaluation</a>
+    </nav>
+    <span class="status" id="status" role="status"><span class="dot"></span>Connexion…</span>
+  </div>
+</header>
+<main class="page">
+  <div class="head">
+    <div>
+      <h1>Dossiers</h1>
+      <p>Chaque décision s'appuie sur des preuves et des clauses du contrat.</p>
+    </div>
+    <a class="btn" href="submit.html">Déclarer un sinistre</a>
+  </div>
+
+  <section class="kpis" aria-label="Résumé">
+    <div class="kpi"><div class="small muted">Traités automatiquement</div><div class="v" id="k-auto">…</div></div>
+    <div class="kpi"><div class="small muted">À revoir par un humain</div><div class="v" id="k-human">…</div></div>
+    <div class="kpi"><div class="small muted">Décisions sans preuve valide</div><div class="v" id="k-cite">…</div></div>
+  </section>
+
+  <section aria-label="Filtres" style="display:flex;flex-wrap:wrap;gap:8px;align-items:center">
+    <button class="chip" type="button" data-route="all" aria-pressed="true">Tous</button>
+    <button class="chip" type="button" data-route="automatic" aria-pressed="false">Automatiques</button>
+    <button class="chip" type="button" data-route="human_review" aria-pressed="false">Revue humaine</button>
+    <button class="chip" type="button" data-route="fraud_review" aria-pressed="false">Revue fraude</button>
+    <div style="margin-left:auto;display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+      <label for="set" class="small muted">Jeu de test</label>
+      <select id="set" class="input" style="height:38px"></select>
+      <label for="q" class="sr-only">Rechercher un dossier</label>
+      <input id="q" class="input" type="search" placeholder="Rechercher un dossier" style="height:38px;width:220px">
+    </div>
+  </section>
+
+  <div class="table-box">
+    <table class="t">
+      <thead>
+        <tr>
+          <th scope="col" style="width:30%">Dossier</th>
+          <th scope="col" class="num" style="width:14%">Demandé</th>
+          <th scope="col" style="width:26%">Résultat</th>
+          <th scope="col" style="width:15%">Risque fraude</th>
+          <th scope="col" class="num" style="width:15%">Indemnité</th>
+        </tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+</main>
+</body>
+</html>

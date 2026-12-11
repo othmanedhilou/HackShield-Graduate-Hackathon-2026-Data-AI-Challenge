@@ -1,0 +1,5 @@
+# Optional: real-photo damage detection with the fine-tuned YOLO11x-seg model.
+# Install CPU torch first to avoid the large CUDA build:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+# The pipeline still runs without these packages or without models/best.pt.
+ultralytics>=8.3

@@ -1,0 +1,590 @@
+{
+  "set": "heldout",
+  "n_claims": 30,
+  "decision_accuracy": 0.9333,
+  "route_accuracy": 0.9333,
+  "decision_and_route_accuracy": 0.9333,
+  "fraud_risk_label_accuracy": 1.0,
+  "required_citations_present": 0.9,
+  "decisions_without_valid_citation": 0.0,
+  "payout_exact_match": 0.8462,
+  "human_review_rate": 0.3667,
+  "fraud_review_rate": 0.1333,
+  "automatic_rate": 0.5,
+  "routing": {
+    "automatic": {
+      "precision": 1.0,
+      "recall": 0.8823529411764706,
+      "f1": 0.9375,
+      "tp": 15,
+      "fp": 0,
+      "fn": 2
+    },
+    "human_review": {
+      "precision": 0.8181818181818182,
+      "recall": 1.0,
+      "f1": 0.9,
+      "tp": 9,
+      "fp": 2,
+      "fn": 0
+    },
+    "fraud_review": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  "route_confusion_matrix": {
+    "automatic": {
+      "automatic": 15,
+      "human_review": 2,
+      "fraud_review": 0
+    },
+    "human_review": {
+      "automatic": 0,
+      "human_review": 9,
+      "fraud_review": 0
+    },
+    "fraud_review": {
+      "automatic": 0,
+      "human_review": 0,
+      "fraud_review": 4
+    }
+  },
+  "decision_confusion_matrix": {
+    "covered": {
+      "covered": 11,
+      "not_covered": 0,
+      "undetermined": 2
+    },
+    "not_covered": {
+      "covered": 0,
+      "not_covered": 4,
+      "undetermined": 0
+    },
+    "undetermined": {
+      "covered": 0,
+      "not_covered": 0,
+      "undetermined": 13
+    }
+  },
+  "fraud": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 4,
+    "fp": 0,
+    "fn": 0,
+    "tn": 26,
+    "threshold": 0.5,
+    "confusion_matrix": {
+      "actual_fraud": {
+        "flagged": 4,
+        "not_flagged": 0
+      },
+      "actual_not_fraud": {
+        "flagged": 0,
+        "not_flagged": 26
+      }
+    },
+    "false_positives": [],
+    "false_negatives": [],
+    "score_distribution": {
+      "expected_fraud": [
+        0.5,
+        0.5,
+        0.5,
+        0.8
+      ],
+      "expected_not_fraud": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.1,
+        0.1,
+        0.2,
+        0.4
+      ],
+      "histogram": {
+        "0.0": 22,
+        "0.1": 2,
+        "0.2": 1,
+        "0.4": 1,
+        "0.5": 3,
+        "0.8": 1
+      }
+    }
+  },
+  "extraction_exact_match": {
+    "quote_amount": {
+      "correct": 27,
+      "total": 27,
+      "rate": 1.0
+    },
+    "quote_date": {
+      "correct": 27,
+      "total": 27,
+      "rate": 1.0
+    }
+  },
+  "schema_errors": 0,
+  "citation_invalid_events": 0,
+  "error_states": {
+    "needs_human_review": 15,
+    "extraction_failed": 1,
+    "low_quality": 1
+  },
+  "failure_rate_by_step": {
+    "document_agent": 0.033,
+    "image_agent": 0.033
+  },
+  "latency_ms": {
+    "mean": 130.9,
+    "p95": 303.3,
+    "max": 1414.6,
+    "mean_by_step": {
+      "validation": 28.3,
+      "classification": 2.5,
+      "form_agent": 0.7,
+      "document_agent": 32.6,
+      "image_agent": 91.8,
+      "contract_agent": 2.1,
+      "history": 1.1,
+      "consistency": 0.1,
+      "fraud": 0.0,
+      "arbiter": 0.1,
+      "citations": 0.0
+    }
+  },
+  "cost_per_claim_eur": 0.0,
+  "cost_note": "No paid API: every step runs locally (rules, BM25, optional local YOLO on CPU).",
+  "per_claim": [
+    {
+      "claim_id": "HO-001",
+      "expected": "covered/automatic/low",
+      "got": "undetermined/human_review/low",
+      "fraud_score": 0.0,
+      "eligible_amount_eur": null,
+      "expected_amount_eur": 612.0,
+      "ok": false,
+      "reasons": [
+        "rule 6: incomplete evidence: aucune photo exploitable"
+      ]
+    },
+    {
+      "claim_id": "HO-002",
+      "expected": "covered/automatic/low",
+      "got": "covered/automatic/low",
+      "fraud_score": 0.0,
+      "eligible_amount_eur": 367.6,
+      "expected_amount_eur": 367.6,
+      "ok": true,
+      "reasons": [
+        "rule 8: covered, payout = min(claimed 567.6, quote 567.6) - deductible 200"
+      ]
+    },
+    {
+      "claim_id": "HO-003",
+      "expected": "covered/automatic/low",
+      "got": "covered/automatic/low",
+      "fraud_score": 0.0,
+      "eligible_amount_eur": 1090.0,
+      "expected_amount_eur": 1090.0,
+      "ok": true,
+      "reasons": [
+        "rule 8: covered, payout = min(claimed 1590, quote 1590) - deductible 500"
+      ]
+    },
+    {
+      "claim_id": "HO-004",
+      "expected": "covered/automatic/low",
+      "got": "covered/automatic/low",
+      "fraud_score": 0.0,
+      "eligible_amount_eur": 0.0,
+      "expected_amount_eur": 0.0,
+      "ok": true,
+      "reasons": [
+        "rule 8: covered, payout = min(claimed 384, quote 384) - deductible 500"
+      ]
+    },
+    {
+      "claim_id": "HO-005",
+      "expected": "covered/automatic/low",
+      "got": "covered/automatic/low",
+      "fraud_score": 0.0,
+      "eligible_amount_eur": 2364.0,
+      "expected_amount_eur": 2364.0,
+      "ok": true,
+      "reasons": [
+        "rule 8: covered, payout = min(claimed 2664, quote 2664) - deductible 300"
+      ]
+    },
+    {
+      "claim_id": "HO-006",
+      "expected": "covered/automatic/low",
+      "got": "covered/automatic/low",
+      "fraud_score": 0.0,
+      "eligible_amount_eur": 800.0,
+      "expected_amount_eur": 800.0,
+      "ok": true,
+      "reasons": [
+        "rule 8: covered, payout = min(claimed 1000, quote 1200) - deductible 200"
+      ]
+    },
+    {
+      "claim_id": "HO-007",
+      "expected": "covered/automatic/low",
+      "got": "covered/automatic/low",
+      "fraud_score": 0.0,
+      "eligible_amount_eur": 532.4,
+      "expected_amount_eur": 532.4,
+      "ok": true,
+      "reasons": [
+        "rule 8: covered, payout = min(claimed 782.4, quote 782.4) - deductible 250"
+      ]
+    },
+    {
+      "claim_id": "HO-008",
+      "expected": "covered/automatic/low",
+      "got": "covered/automatic/low",
+      "fraud_score": 0.0,
+      "eligible_amount_eur": 506.4,
+      "expected_amount_eur": 506.4,
+      "ok": true,
+      "reasons": [
+        "rule 8: covered, payout = min(claimed 1256.4, quote 1256.4) - deductible 750"
+      ]
+    },
+    {
+      "claim_id": "HO-009",
+      "expected": "covered/automatic/low",
+      "got": "covered/automatic/low",
+      "fraud_score": 0.0,
+      "eligible_amount_eur": 600.0,
+      "expected_amount_eur": 600.0,
+      "ok": true,
+      "reasons": [
+        "rule 8: covered, payout = min(claimed 900, quote 900) - deductible 300"
+      ]
+    },
+    {
+      "claim_id": "HO-010",
+      "expected": "covered/automatic/low",
+      "got": "covered/automatic/low",
+      "fraud_score": 0.0,
+      "eligible_amount_eur": 0.0,
+      "expected_amount_eur": 0.0,
+      "ok": true,
+      "reasons": [
+        "rule 8: covered, payout = min(claimed 228, quote 228) - deductible 250"
+      ]
+    },
+    {
+      "claim_id": "HO-011",
+      "expected": "covered/automatic/low",
+      "got": "covered/automatic/low",
+      "fraud_score": 0.0,
+      "eligible_amount_eur": 640.0,
+      "expected_amount_eur": 640.0,
+      "ok": true,
+      "reasons": [
+        "rule 8: covered, payout = min(claimed 1140, quote 1140) - deductible 500"
+      ]
+    },
+    {
+      "claim_id": "HO-012",
+      "expected": "covered/automatic/low",
+      "got": "undetermined/human_review/low",
+      "fraud_score": 0.0,
+      "eligible_amount_eur": null,
+      "expected_amount_eur": 59.2,
+      "ok": false,
+      "reasons": [
+        "rule 7: no_photo_shows_damage"
+      ]
+    },
+    {
+      "claim_id": "HO-013",
+      "expected": "undetermined/human_review/unknown",
+      "got": "undetermined/human_review/unknown",
+      "fraud_score": 0.0,
+      "eligible_amount_eur": null,
+      "expected_amount_eur": null,
+      "ok": true,
+      "reasons": [
+        "rule 6: incomplete evidence: devis de reparation absent ou illisible; aucune photo exploitable"
+      ]
+    },
+    {
+      "claim_id": "HO-014",
+      "expected": "undetermined/human_review/low",
+      "got": "undetermined/human_review/low",
+      "fraud_score": 0.0,
+      "eligible_amount_eur": null,
+      "expected_amount_eur": null,
+      "ok": true,
+      "reasons": [
+        "rule 6: incomplete evidence: aucune photo exploitable"
+      ]
+    },
+    {
+      "claim_id": "HO-015",
+      "expected": "undetermined/human_review/medium",
+      "got": "undetermined/human_review/medium",
+      "fraud_score": 0.4,
+      "eligible_amount_eur": null,
+      "expected_amount_eur": null,
+      "ok": true,
+      "reasons": [
+        "rule 6: incomplete evidence: aucune photo exploitable"
+      ]
+    },
+    {
+      "claim_id": "HO-016",
+      "expected": "undetermined/human_review/low",
+      "got": "undetermined/human_review/low",
+      "fraud_score": 0.0,
+      "eligible_amount_eur": null,
+      "expected_amount_eur": null,
+      "ok": true,
+      "reasons": [
+        "rule 7: claimed_above_quote"
+      ]
+    },
+    {
+      "claim_id": "HO-017",
+      "expected": "undetermined/human_review/unknown",
+      "got": "undetermined/human_review/unknown",
+      "fraud_score": 0.1,
+      "eligible_amount_eur": null,
+      "expected_amount_eur": null,
+      "ok": true,
+      "reasons": [
+        "rule 6: incomplete evidence: devis de reparation absent ou illisible"
+      ]
+    },
+    {
+      "claim_id": "HO-018",
+      "expected": "undetermined/human_review/low",
+      "got": "undetermined/human_review/low",
+      "fraud_score": 0.0,
+      "eligible_amount_eur": null,
+      "expected_amount_eur": null,
+      "ok": true,
+      "reasons": [
+        "rule 6: incomplete evidence: aucune photo exploitable"
+      ]
+    },
+    {
+      "claim_id": "HO-019",
+      "expected": "undetermined/human_review/low",
+      "got": "undetermined/human_review/low",
+      "fraud_score": 0.0,
+      "eligible_amount_eur": null,
+      "expected_amount_eur": null,
+      "ok": true,
+      "reasons": [
+        "rule 5: la description contredit le type declare"
+      ]
+    },
+    {
+      "claim_id": "HO-020",
+      "expected": "undetermined/human_review/unknown",
+      "got": "undetermined/human_review/unknown",
+      "fraud_score": 0.1,
+      "eligible_amount_eur": null,
+      "expected_amount_eur": null,
+      "ok": true,
+      "reasons": [
+        "rule 5: l'evenement decrit n'est pas traite par le contrat"
+      ]
+    },
+    {
+      "claim_id": "HO-021",
+      "expected": "undetermined/human_review/low",
+      "got": "undetermined/human_review/low",
+      "fraud_score": 0.0,
+      "eligible_amount_eur": null,
+      "expected_amount_eur": null,
+      "ok": true,
+      "reasons": [
+        "rule 5: aucune clause ne couvre clairement ce type de sinistre"
+      ]
+    },
+    {
+      "claim_id": "HO-022",
+      "expected": "not_covered/automatic/low",
+      "got": "not_covered/automatic/low",
+      "fraud_score": 0.0,
+      "eligible_amount_eur": null,
+      "expected_amount_eur": null,
+      "ok": true,
+      "reasons": [
+        "rule 3: 'mechanical_failure' is excluded by clause C-02"
+      ]
+    },
+    {
+      "claim_id": "HO-023",
+      "expected": "not_covered/automatic/low",
+      "got": "not_covered/automatic/low",
+      "fraud_score": 0.0,
+      "eligible_amount_eur": null,
+      "expected_amount_eur": null,
+      "ok": true,
+      "reasons": [
+        "rule 2: incident outside the policy effective dates"
+      ]
+    },
+    {
+      "claim_id": "HO-024",
+      "expected": "not_covered/automatic/low",
+      "got": "not_covered/automatic/low",
+      "fraud_score": 0.0,
+      "eligible_amount_eur": null,
+      "expected_amount_eur": null,
+      "ok": true,
+      "reasons": [
+        "rule 3: guarantee 'collision_damage' not in the policy"
+      ]
+    },
+    {
+      "claim_id": "HO-025",
+      "expected": "not_covered/automatic/low",
+      "got": "not_covered/automatic/low",
+      "fraud_score": 0.0,
+      "eligible_amount_eur": null,
+      "expected_amount_eur": null,
+      "ok": true,
+      "reasons": [
+        "rule 3: 'mechanical_failure' is excluded by clause C-02"
+      ]
+    },
+    {
+      "claim_id": "HO-026",
+      "expected": "undetermined/fraud_review/high",
+      "got": "undetermined/fraud_review/high",
+      "fraud_score": 0.8,
+      "eligible_amount_eur": null,
+      "expected_amount_eur": null,
+      "ok": true,
+      "reasons": [
+        "rule 4: fraud score 0.80 >= 0.5"
+      ]
+    },
+    {
+      "claim_id": "HO-027",
+      "expected": "undetermined/fraud_review/high",
+      "got": "undetermined/fraud_review/high",
+      "fraud_score": 0.5,
+      "eligible_amount_eur": null,
+      "expected_amount_eur": null,
+      "ok": true,
+      "reasons": [
+        "rule 4: fraud score 0.50 >= 0.5"
+      ]
+    },
+    {
+      "claim_id": "HO-028",
+      "expected": "undetermined/fraud_review/high",
+      "got": "undetermined/fraud_review/high",
+      "fraud_score": 0.5,
+      "eligible_amount_eur": null,
+      "expected_amount_eur": null,
+      "ok": true,
+      "reasons": [
+        "rule 4: fraud score 0.50 >= 0.5"
+      ]
+    },
+    {
+      "claim_id": "HO-029",
+      "expected": "undetermined/fraud_review/high",
+      "got": "undetermined/fraud_review/high",
+      "fraud_score": 0.5,
+      "eligible_amount_eur": null,
+      "expected_amount_eur": null,
+      "ok": true,
+      "reasons": [
+        "rule 4: fraud score 0.50 >= 0.5"
+      ]
+    },
+    {
+      "claim_id": "HO-030",
+      "expected": "covered/automatic/low",
+      "got": "covered/automatic/low",
+      "fraud_score": 0.2,
+      "eligible_amount_eur": 440.0,
+      "expected_amount_eur": 440.0,
+      "ok": true,
+      "reasons": [
+        "rule 8: covered, payout = min(claimed 840, quote 840) - deductible 400"
+      ]
+    }
+  ],
+  "vision_model": "enabled if available",
+  "degraded_modes": {
+    "no_vision_model": {
+      "routes": {
+        "human_review": 22,
+        "automatic": 4,
+        "fraud_review": 4
+      },
+      "decisions": {
+        "undetermined": 26,
+        "not_covered": 4
+      },
+      "crashes": 0,
+      "crash_details": [],
+      "covered_automatically": 0
+    },
+    "photos_removed": {
+      "routes": {
+        "human_review": 23,
+        "automatic": 4,
+        "fraud_review": 3
+      },
+      "decisions": {
+        "undetermined": 26,
+        "not_covered": 4
+      },
+      "crashes": 0,
+      "crash_details": [],
+      "covered_automatically": 0
+    },
+    "documents_removed": {
+      "routes": {
+        "human_review": 25,
+        "automatic": 4,
+        "fraud_review": 1
+      },
+      "decisions": {
+        "undetermined": 26,
+        "not_covered": 4
+      },
+      "crashes": 0,
+      "crash_details": [],
+      "covered_automatically": 0
+    }
+  }
+}

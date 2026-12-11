@@ -1,0 +1,244 @@
+{
+  "set": "dev",
+  "n_claims": 4,
+  "decision_accuracy": 1.0,
+  "route_accuracy": 1.0,
+  "decision_and_route_accuracy": 1.0,
+  "fraud_risk_label_accuracy": 1.0,
+  "required_citations_present": 1.0,
+  "decisions_without_valid_citation": 0.0,
+  "payout_exact_match": 1.0,
+  "human_review_rate": 0.25,
+  "fraud_review_rate": 0.25,
+  "automatic_rate": 0.5,
+  "routing": {
+    "automatic": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    },
+    "human_review": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    "fraud_review": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  "route_confusion_matrix": {
+    "automatic": {
+      "automatic": 2,
+      "human_review": 0,
+      "fraud_review": 0
+    },
+    "human_review": {
+      "automatic": 0,
+      "human_review": 1,
+      "fraud_review": 0
+    },
+    "fraud_review": {
+      "automatic": 0,
+      "human_review": 0,
+      "fraud_review": 1
+    }
+  },
+  "decision_confusion_matrix": {
+    "covered": {
+      "covered": 1,
+      "not_covered": 0,
+      "undetermined": 0
+    },
+    "not_covered": {
+      "covered": 0,
+      "not_covered": 1,
+      "undetermined": 0
+    },
+    "undetermined": {
+      "covered": 0,
+      "not_covered": 0,
+      "undetermined": 2
+    }
+  },
+  "fraud": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "tn": 3,
+    "threshold": 0.5,
+    "confusion_matrix": {
+      "actual_fraud": {
+        "flagged": 1,
+        "not_flagged": 0
+      },
+      "actual_not_fraud": {
+        "flagged": 0,
+        "not_flagged": 3
+      }
+    },
+    "false_positives": [],
+    "false_negatives": [],
+    "score_distribution": {
+      "expected_fraud": [
+        1.0
+      ],
+      "expected_not_fraud": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "histogram": {
+        "0.0": 3,
+        "1.0": 1
+      }
+    }
+  },
+  "extraction_exact_match": {
+    "quote_amount": {
+      "correct": 3,
+      "total": 3,
+      "rate": 1.0
+    },
+    "quote_date": {
+      "correct": 3,
+      "total": 3,
+      "rate": 1.0
+    }
+  },
+  "schema_errors": 0,
+  "citation_invalid_events": 0,
+  "error_states": {
+    "needs_human_review": 2
+  },
+  "failure_rate_by_step": {},
+  "latency_ms": {
+    "mean": 21.9,
+    "p95": 53.8,
+    "max": 53.8,
+    "mean_by_step": {
+      "validation": 1.9,
+      "classification": 6.1,
+      "form_agent": 2.0,
+      "document_agent": 4.5,
+      "image_agent": 6.1,
+      "contract_agent": 2.6,
+      "history": 0.0,
+      "consistency": 0.1,
+      "fraud": 0.1,
+      "arbiter": 0.2,
+      "citations": 0.0
+    }
+  },
+  "cost_per_claim_eur": 0.0,
+  "cost_note": "No paid API: every step runs locally (rules, BM25, optional local YOLO on CPU).",
+  "per_claim": [
+    {
+      "claim_id": "CLM-SYN-001",
+      "expected": "covered/automatic/low",
+      "got": "covered/automatic/low",
+      "fraud_score": 0.0,
+      "eligible_amount_eur": 1550.0,
+      "expected_amount_eur": 1550.0,
+      "ok": true,
+      "reasons": [
+        "rule 8: covered, payout = min(claimed 1850, quote 1850) - deductible 300"
+      ]
+    },
+    {
+      "claim_id": "CLM-SYN-002",
+      "expected": "undetermined/human_review/unknown",
+      "got": "undetermined/human_review/unknown",
+      "fraud_score": 0.0,
+      "eligible_amount_eur": null,
+      "expected_amount_eur": null,
+      "ok": true,
+      "reasons": [
+        "rule 6: incomplete evidence: devis de reparation absent ou illisible"
+      ]
+    },
+    {
+      "claim_id": "CLM-SYN-003",
+      "expected": "undetermined/fraud_review/high",
+      "got": "undetermined/fraud_review/high",
+      "fraud_score": 1.0,
+      "eligible_amount_eur": null,
+      "expected_amount_eur": null,
+      "ok": true,
+      "reasons": [
+        "rule 4: fraud score 1.00 >= 0.5"
+      ]
+    },
+    {
+      "claim_id": "CLM-SYN-004",
+      "expected": "not_covered/automatic/low",
+      "got": "not_covered/automatic/low",
+      "fraud_score": 0.0,
+      "eligible_amount_eur": null,
+      "expected_amount_eur": null,
+      "ok": true,
+      "reasons": [
+        "rule 3: 'mechanical_failure' is excluded by clause C-02"
+      ]
+    }
+  ],
+  "vision_model": "enabled if available",
+  "degraded_modes": {
+    "no_vision_model": {
+      "routes": {
+        "automatic": 2,
+        "human_review": 1,
+        "fraud_review": 1
+      },
+      "decisions": {
+        "covered": 1,
+        "undetermined": 2,
+        "not_covered": 1
+      },
+      "crashes": 0,
+      "crash_details": [],
+      "covered_automatically": 1
+    },
+    "photos_removed": {
+      "routes": {
+        "human_review": 2,
+        "fraud_review": 1,
+        "automatic": 1
+      },
+      "decisions": {
+        "undetermined": 3,
+        "not_covered": 1
+      },
+      "crashes": 0,
+      "crash_details": [],
+      "covered_automatically": 0
+    },
+    "documents_removed": {
+      "routes": {
+        "human_review": 2,
+        "fraud_review": 1,
+        "automatic": 1
+      },
+      "decisions": {
+        "undetermined": 3,
+        "not_covered": 1
+      },
+      "crashes": 0,
+      "crash_details": [],
+      "covered_automatically": 0
+    }
+  }
+}

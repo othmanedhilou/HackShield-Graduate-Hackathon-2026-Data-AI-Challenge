@@ -1,0 +1,392 @@
+{
+  "source": "VehiDE official val split (VeriClaim TEST split, never used for training)",
+  "seed": 2026,
+  "photos": [
+    {
+      "file": "scratch_01.jpg",
+      "slot": "scratch",
+      "vehide_class": "tray_son",
+      "original_name": "15012020_101211image450277.jpg",
+      "gt_classes": [
+        "thung",
+        "tray_son",
+        "tray_son",
+        "tray_son"
+      ],
+      "width": 800,
+      "height": 600,
+      "spare": false
+    },
+    {
+      "file": "scratch_02.jpg",
+      "slot": "scratch",
+      "vehide_class": "tray_son",
+      "original_name": "13012020_104022image418466.jpg",
+      "gt_classes": [
+        "tray_son"
+      ],
+      "width": 800,
+      "height": 600,
+      "spare": false
+    },
+    {
+      "file": "scratch_03.jpg",
+      "slot": "scratch",
+      "vehide_class": "tray_son",
+      "original_name": "07012020_111600image995887.jpg",
+      "gt_classes": [
+        "tray_son",
+        "tray_son",
+        "tray_son"
+      ],
+      "width": 1632,
+      "height": 1224,
+      "spare": false
+    },
+    {
+      "file": "scratch_04.jpg",
+      "slot": "scratch",
+      "vehide_class": "tray_son",
+      "original_name": "08012020_094002image610599.jpg",
+      "gt_classes": [
+        "tray_son"
+      ],
+      "width": 2016,
+      "height": 1512,
+      "spare": false
+    },
+    {
+      "file": "scratch_05.jpg",
+      "slot": "scratch",
+      "vehide_class": "tray_son",
+      "original_name": "07012020_103243image264869.jpg",
+      "gt_classes": [
+        "tray_son",
+        "tray_son"
+      ],
+      "width": 1632,
+      "height": 1224,
+      "spare": false
+    },
+    {
+      "file": "scratch_06.jpg",
+      "slot": "scratch",
+      "vehide_class": "tray_son",
+      "original_name": "02012020_082351image2366.jpg",
+      "gt_classes": [
+        "tray_son",
+        "tray_son"
+      ],
+      "width": 1066,
+      "height": 600,
+      "spare": false
+    },
+    {
+      "file": "scratch_07.jpg",
+      "slot": "scratch",
+      "vehide_class": "tray_son",
+      "original_name": "14012020_143411image309202.jpg",
+      "gt_classes": [
+        "tray_son"
+      ],
+      "width": 2016,
+      "height": 1512,
+      "spare": false
+    },
+    {
+      "file": "scratch_08.jpg",
+      "slot": "scratch",
+      "vehide_class": "tray_son",
+      "original_name": "06012020_093629image81505.jpg",
+      "gt_classes": [
+        "tray_son"
+      ],
+      "width": 1224,
+      "height": 1632,
+      "spare": false
+    },
+    {
+      "file": "scratch_11.jpg",
+      "slot": "scratch",
+      "vehide_class": "tray_son",
+      "original_name": "14012020_101741image681400.jpg",
+      "gt_classes": [
+        "tray_son",
+        "tray_son",
+        "tray_son"
+      ],
+      "width": 1632,
+      "height": 1224,
+      "spare": false
+    },
+    {
+      "file": "dent_01.jpg",
+      "slot": "dent",
+      "vehide_class": "mop_lom",
+      "original_name": "06012020_095154image866747.jpg",
+      "gt_classes": [
+        "mop_lom"
+      ],
+      "width": 1632,
+      "height": 1224,
+      "spare": false
+    },
+    {
+      "file": "dent_02.jpg",
+      "slot": "dent",
+      "vehide_class": "mop_lom",
+      "original_name": "14012020_111921image323043.jpg",
+      "gt_classes": [
+        "mop_lom"
+      ],
+      "width": 2016,
+      "height": 1512,
+      "spare": false
+    },
+    {
+      "file": "dent_03.jpg",
+      "slot": "dent",
+      "vehide_class": "mop_lom",
+      "original_name": "17012020_091631image918465.jpg",
+      "gt_classes": [
+        "mop_lom"
+      ],
+      "width": 1632,
+      "height": 1224,
+      "spare": false
+    },
+    {
+      "file": "dent_04.jpg",
+      "slot": "dent",
+      "vehide_class": "mop_lom",
+      "original_name": "03012020_091845image33065.jpg",
+      "gt_classes": [
+        "mop_lom"
+      ],
+      "width": 2016,
+      "height": 1512,
+      "spare": false
+    },
+    {
+      "file": "dent_05.jpg",
+      "slot": "dent",
+      "vehide_class": "mop_lom",
+      "original_name": "13012020_111245image448602.jpg",
+      "gt_classes": [
+        "mop_lom"
+      ],
+      "width": 800,
+      "height": 600,
+      "spare": false
+    },
+    {
+      "file": "dent_06.jpg",
+      "slot": "dent",
+      "vehide_class": "mop_lom",
+      "original_name": "02012020_141737image209389.jpg",
+      "gt_classes": [
+        "mop_lom"
+      ],
+      "width": 800,
+      "height": 600,
+      "spare": false
+    },
+    {
+      "file": "dent_07.jpg",
+      "slot": "dent",
+      "vehide_class": "mop_lom",
+      "original_name": "13012020_101617image976752.jpg",
+      "gt_classes": [
+        "mop_lom"
+      ],
+      "width": 2016,
+      "height": 1512,
+      "spare": false
+    },
+    {
+      "file": "dent_08.jpg",
+      "slot": "dent",
+      "vehide_class": "mop_lom",
+      "original_name": "15012020_113522image466190.jpg",
+      "gt_classes": [
+        "mop_lom"
+      ],
+      "width": 800,
+      "height": 600,
+      "spare": false
+    },
+    {
+      "file": "dent_09.jpg",
+      "slot": "dent",
+      "vehide_class": "mop_lom",
+      "original_name": "02122020_154438image489932.jpg",
+      "gt_classes": [
+        "vo_kinh",
+        "mop_lom",
+        "mop_lom",
+        "mop_lom"
+      ],
+      "width": 2016,
+      "height": 1512,
+      "spare": true
+    },
+    {
+      "file": "dent_10.jpg",
+      "slot": "dent",
+      "vehide_class": "mop_lom",
+      "original_name": "08012020_100456image241936.jpg",
+      "gt_classes": [
+        "mop_lom"
+      ],
+      "width": 2016,
+      "height": 1512,
+      "spare": true
+    },
+    {
+      "file": "broken_lamp_01.jpg",
+      "slot": "broken_lamp",
+      "vehide_class": "be_den",
+      "original_name": "13012020_111116image894346.jpg",
+      "gt_classes": [
+        "be_den"
+      ],
+      "width": 2016,
+      "height": 1512,
+      "spare": false
+    },
+    {
+      "file": "broken_lamp_02.jpg",
+      "slot": "broken_lamp",
+      "vehide_class": "be_den",
+      "original_name": "14102020_111753image473310.jpg",
+      "gt_classes": [
+        "be_den"
+      ],
+      "width": 800,
+      "height": 600,
+      "spare": false
+    },
+    {
+      "file": "broken_lamp_04.jpg",
+      "slot": "broken_lamp",
+      "vehide_class": "be_den",
+      "original_name": "02012020_091034image833780.jpg",
+      "gt_classes": [
+        "be_den"
+      ],
+      "width": 800,
+      "height": 600,
+      "spare": true
+    },
+    {
+      "file": "missing_part_01.jpg",
+      "slot": "missing_part",
+      "vehide_class": "mat_bo_phan",
+      "original_name": "15012020_110319image27595.jpg",
+      "gt_classes": [
+        "mat_bo_phan"
+      ],
+      "width": 1066,
+      "height": 600,
+      "spare": false
+    },
+    {
+      "file": "missing_part_03.jpg",
+      "slot": "missing_part",
+      "vehide_class": "mat_bo_phan",
+      "original_name": "10012020_082649image244311.jpg",
+      "gt_classes": [
+        "mat_bo_phan"
+      ],
+      "width": 800,
+      "height": 600,
+      "spare": false
+    },
+    {
+      "file": "tear_01.jpg",
+      "slot": "tear",
+      "vehide_class": "rach",
+      "original_name": "16012020_145528image262413.jpg",
+      "gt_classes": [
+        "rach"
+      ],
+      "width": 600,
+      "height": 800,
+      "spare": false
+    },
+    {
+      "file": "tear_02.jpg",
+      "slot": "tear",
+      "vehide_class": "rach",
+      "original_name": "11012020_114056image674180.jpg",
+      "gt_classes": [
+        "rach"
+      ],
+      "width": 2016,
+      "height": 1512,
+      "spare": false
+    },
+    {
+      "file": "tear_03.jpg",
+      "slot": "tear",
+      "vehide_class": "rach",
+      "original_name": "03012020_092748image979671.jpg",
+      "gt_classes": [
+        "rach"
+      ],
+      "width": 800,
+      "height": 600,
+      "spare": true
+    },
+    {
+      "file": "tear_04.jpg",
+      "slot": "tear",
+      "vehide_class": "rach",
+      "original_name": "07012020_091650image22169.jpg",
+      "gt_classes": [
+        "rach",
+        "rach"
+      ],
+      "width": 800,
+      "height": 600,
+      "spare": true
+    },
+    {
+      "file": "puncture_01.jpg",
+      "slot": "puncture",
+      "vehide_class": "thung",
+      "original_name": "27102020_092926image205887.jpg",
+      "gt_classes": [
+        "thung"
+      ],
+      "width": 2016,
+      "height": 1512,
+      "spare": false
+    },
+    {
+      "file": "puncture_02.jpg",
+      "slot": "puncture",
+      "vehide_class": "thung",
+      "original_name": "31122020_092406image256110.jpg",
+      "gt_classes": [
+        "thung"
+      ],
+      "width": 2016,
+      "height": 1512,
+      "spare": true
+    },
+    {
+      "file": "puncture_03.jpg",
+      "slot": "puncture",
+      "vehide_class": "thung",
+      "original_name": "20012020_145357image816095.jpg",
+      "gt_classes": [
+        "thung"
+      ],
+      "width": 1632,
+      "height": 1224,
+      "spare": true
+    }
+  ],
+  "anonymisation": "Top-left adjuster overlay (email, plate, timestamp) pixelated on every photo; photos showing readable plates or people removed, one remaining plate and bystander pixelated; EXIF metadata removed."
+}

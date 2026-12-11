@@ -1,0 +1,409 @@
+[
+  {
+    "claim_id": "HO-001",
+    "category": "normal",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 612.0,
+    "claimed_amount_eur": 912.0,
+    "quote_total_ttc_eur": 912.0
+  },
+  {
+    "claim_id": "HO-002",
+    "category": "normal",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 367.6,
+    "claimed_amount_eur": 567.6,
+    "quote_total_ttc_eur": 567.6
+  },
+  {
+    "claim_id": "HO-003",
+    "category": "normal",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 1090.0,
+    "claimed_amount_eur": 1590.0,
+    "quote_total_ttc_eur": 1590.0
+  },
+  {
+    "claim_id": "HO-004",
+    "category": "normal_zero_payout",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 0.0,
+    "claimed_amount_eur": 384.0,
+    "quote_total_ttc_eur": 384.0
+  },
+  {
+    "claim_id": "HO-005",
+    "category": "normal",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 2364.0,
+    "claimed_amount_eur": 2664.0,
+    "quote_total_ttc_eur": 2664.0
+  },
+  {
+    "claim_id": "HO-006",
+    "category": "normal_claim_below_quote",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 800.0,
+    "claimed_amount_eur": 1000.0,
+    "quote_total_ttc_eur": 1200.0
+  },
+  {
+    "claim_id": "HO-007",
+    "category": "normal",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 532.4,
+    "claimed_amount_eur": 782.4,
+    "quote_total_ttc_eur": 782.4
+  },
+  {
+    "claim_id": "HO-008",
+    "category": "normal",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 506.4,
+    "claimed_amount_eur": 1256.4,
+    "quote_total_ttc_eur": 1256.4
+  },
+  {
+    "claim_id": "HO-009",
+    "category": "normal",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 600.0,
+    "claimed_amount_eur": 900.0,
+    "quote_total_ttc_eur": 900.0
+  },
+  {
+    "claim_id": "HO-010",
+    "category": "normal_zero_payout",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 0.0,
+    "claimed_amount_eur": 228.0,
+    "quote_total_ttc_eur": 228.0
+  },
+  {
+    "claim_id": "HO-011",
+    "category": "normal",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 640.0,
+    "claimed_amount_eur": 1140.0,
+    "quote_total_ttc_eur": 1140.0
+  },
+  {
+    "claim_id": "HO-012",
+    "category": "normal",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 59.2,
+    "claimed_amount_eur": 259.2,
+    "quote_total_ttc_eur": 259.2
+  },
+  {
+    "claim_id": "HO-013",
+    "category": "missing_quote",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "claimed_amount_eur": 700.0,
+    "quote_total_ttc_eur": null
+  },
+  {
+    "claim_id": "HO-014",
+    "category": "missing_photo",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "claimed_amount_eur": 706.8,
+    "quote_total_ttc_eur": 706.8
+  },
+  {
+    "claim_id": "HO-015",
+    "category": "zone_contradiction",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "medium",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": null,
+    "claimed_amount_eur": 1560.0,
+    "quote_total_ttc_eur": 1560.0
+  },
+  {
+    "claim_id": "HO-016",
+    "category": "amount_slightly_above",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": null,
+    "claimed_amount_eur": 1800.0,
+    "quote_total_ttc_eur": 1500.0
+  },
+  {
+    "claim_id": "HO-017",
+    "category": "unreadable_quote",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "claimed_amount_eur": 576.0,
+    "quote_total_ttc_eur": 576.0
+  },
+  {
+    "claim_id": "HO-018",
+    "category": "unusable_photo",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "claimed_amount_eur": 447.6,
+    "quote_total_ttc_eur": 447.6
+  },
+  {
+    "claim_id": "HO-019",
+    "category": "type_contradiction",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "claimed_amount_eur": 974.4,
+    "quote_total_ttc_eur": 974.4
+  },
+  {
+    "claim_id": "HO-020",
+    "category": "event_not_in_contract",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "claimed_amount_eur": 6500.0,
+    "quote_total_ttc_eur": null
+  },
+  {
+    "claim_id": "HO-021",
+    "category": "type_without_clause",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "claimed_amount_eur": 392.4,
+    "quote_total_ttc_eur": 392.4
+  },
+  {
+    "claim_id": "HO-022",
+    "category": "exclusion",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-02"
+    ],
+    "eligible_amount_eur": null,
+    "claimed_amount_eur": 2571.6,
+    "quote_total_ttc_eur": 2571.6
+  },
+  {
+    "claim_id": "HO-023",
+    "category": "outside_policy_dates",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": null,
+    "claimed_amount_eur": 914.4,
+    "quote_total_ttc_eur": 914.4
+  },
+  {
+    "claim_id": "HO-024",
+    "category": "no_collision_guarantee",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": null,
+    "claimed_amount_eur": 544.8,
+    "quote_total_ttc_eur": 544.8
+  },
+  {
+    "claim_id": "HO-025",
+    "category": "exclusion",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-02"
+    ],
+    "eligible_amount_eur": null,
+    "claimed_amount_eur": 3150.0,
+    "quote_total_ttc_eur": 3000.0
+  },
+  {
+    "claim_id": "HO-026",
+    "category": "fraud_two_hard",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "high",
+    "required_citations": [
+      "C-01",
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "claimed_amount_eur": 2540.0,
+    "quote_total_ttc_eur": 1058.4
+  },
+  {
+    "claim_id": "HO-027",
+    "category": "fraud_duplicate_photo",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "high",
+    "required_citations": [
+      "C-01",
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "claimed_amount_eur": 2064.0,
+    "quote_total_ttc_eur": 2064.0
+  },
+  {
+    "claim_id": "HO-028",
+    "category": "fraud_amount_plus_vague",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "high",
+    "required_citations": [
+      "C-01",
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "claimed_amount_eur": 1870.0,
+    "quote_total_ttc_eur": 622.8
+  },
+  {
+    "claim_id": "HO-029",
+    "category": "fraud_date_plus_recent",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "high",
+    "required_citations": [
+      "C-01",
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "claimed_amount_eur": 1068.0,
+    "quote_total_ttc_eur": 1068.0
+  },
+  {
+    "claim_id": "HO-030",
+    "category": "decoy_soft_signals_only",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 440.0,
+    "claimed_amount_eur": 840.0,
+    "quote_total_ttc_eur": 840.0
+  }
+]

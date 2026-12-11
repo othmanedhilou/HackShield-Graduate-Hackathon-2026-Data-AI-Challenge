@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VeriClaim - déclarer un sinistre</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body data-page="submit">
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="index.html"><svg width="24" height="24" viewBox="0 0 26 26" aria-hidden="true"><rect x="1" y="1" width="24" height="24" rx="6" fill="none" stroke="#7C9CFF" stroke-width="2"/><path d="M7 13.5l4 4 8-9" fill="none" stroke="#E7EAF0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>VeriClaim</a>
+    <nav class="nav" aria-label="Navigation">
+        <a href="index.html">Dossiers</a>
+        <a href="claim.html">Analyse</a>
+        <a href="submit.html" aria-current="page">Déclarer un sinistre</a>
+        <a href="metrics.html">Évaluation</a>
+    </nav>
+    <span class="status" id="status" role="status"><span class="dot"></span>Connexion…</span>
+  </div>
+</header>
+<main class="page">
+  <div class="row">
+    <form id="claim-form" class="panel stack" style="flex:1 1 420px;min-width:0;padding:24px;gap:16px" aria-label="Nouveau sinistre">
+      <h1 style="font-size:26px">Déclarer un sinistre</h1>
+      <input type="hidden" name="policies_set" value="dev">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px">
+        <div class="field"><label for="policy">Contrat</label><select id="policy" name="policy_id" class="input" required></select></div>
+        <div class="field"><label for="date">Date du sinistre</label><input id="date" name="incident_date" type="date" class="input" required></div>
+        <div class="field"><label for="type">Type</label>
+          <select id="type" name="incident_type" class="input">
+            <option value="collision">Collision</option><option value="glass">Bris de glace</option>
+            <option value="theft">Vol</option><option value="mechanical_failure">Panne mécanique</option>
+          </select></div>
+        <div class="field"><label for="amount">Montant demandé (€)</label><input id="amount" name="amount_claimed_eur" type="number" min="0" step="0.01" class="input" required></div>
+      </div>
+      <div class="field"><label for="desc">Que s'est-il passé ?</label><textarea id="desc" name="description" rows="3" class="input" required placeholder="Décrivez le sinistre avec vos mots (français, arabe ou darija)"></textarea></div>
+      <div class="field"><label for="files">Photos et devis (JPG, PNG, PDF, TXT, 15 Mo max)</label>
+        <input id="files" name="files" type="file" multiple accept=".jpg,.jpeg,.png,.webp,.svg,.pdf,.txt" class="small muted" style="border:1px dashed #3A4354;border-radius:8px;padding:14px"></div>
+      <button id="run" class="btn" type="submit" style="font-size:16px;min-height:50px">Analyser le dossier</button>
+    </form>
+
+    <section class="stack" style="flex:1 1 420px;min-width:0;gap:16px" aria-label="Résultat">
+      <div id="result" class="panel stack" style="padding:24px;gap:14px">
+        <div style="display:flex;justify-content:space-between;gap:12px" class="small muted"><span id="step-label">En attente d'un dossier</span><span id="step-count"></span></div>
+        <div class="progress"><div id="bar"></div></div>
+        <div id="outcome" role="status"><p class="small muted" style="margin:0">Remplissez le formulaire puis lancez l'analyse. Tout est traité en local.</p></div>
+      </div>
+      <details class="panel">
+        <summary><svg class="chev" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M5 2l5 5-5 5" fill="none" stroke="#A3ACBC" stroke-width="2" stroke-linecap="round"/></svg><h2 style="font-size:15px">Ce que le modèle a vu sur la photo</h2></summary>
+        <div class="body" id="vision"><p class="small muted" style="margin:0">Disponible après l'analyse.</p></div>
+      </details>
+      <details class="panel">
+        <summary><svg class="chev" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M5 2l5 5-5 5" fill="none" stroke="#A3ACBC" stroke-width="2" stroke-linecap="round"/></svg><h2 style="font-size:15px">Les étapes en détail</h2><span class="small muted" id="evidence-count"></span></summary>
+        <div class="body"><ol class="steplist" id="steps"><li class="small muted">Disponible après l'analyse.</li></ol></div>
+      </details>
+    </section>
+  </div>
+</main>
+</body>
+</html>

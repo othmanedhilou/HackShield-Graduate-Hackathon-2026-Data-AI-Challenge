@@ -1,5 +1,7 @@
 # VeriClaim Hackathon
 
+> **Solution de l'équipe : voir [SOLUTION.md](SOLUTION.md)** (installation, exécution, architecture, résultats, limites).
+
 VeriClaim est un prototype de tri et d'arbitrage de sinistres d'assurance. Le systeme recoit un dossier de sinistre automobile et produit une decision traceable, un score de risque de fraude et un projet de lettre.
 
 Ce depot est le kit de depart des equipes. Il contient le sujet, le perimetre recommande, les contrats d'echange, un dossier de demonstration et la grille d'evaluation.

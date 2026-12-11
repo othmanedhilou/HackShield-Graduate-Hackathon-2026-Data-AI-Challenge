@@ -1,0 +1,164 @@
+[
+  {
+    "claim_id": "CLM-SYN-001",
+    "decision": "covered",
+    "route": "automatic",
+    "fraud_score": 0.0,
+    "fraud_risk": "low",
+    "fraud_signals": [],
+    "eligible_amount_eur": 1550.0,
+    "citations": [
+      "ev-form-incident-date",
+      "ev-policy-period",
+      "ev-policy-coverage",
+      "ev-classify-incident-type",
+      "ev-pdf-estimate-amount",
+      "ev-form-claim-amount",
+      "ev-policy-deductible",
+      "ev-image-damage-left-side",
+      "C-01",
+      "C-05"
+    ],
+    "confidence": 0.9,
+    "needs_human_review": false,
+    "explanation": "Collision couverte. Le montant eligible est le devis de 1850 EUR moins la franchise de 300 EUR, soit 1550 EUR.",
+    "reasons": [
+      "rule 8: covered, payout = min(claimed 1850, quote 1850) - deductible 300"
+    ],
+    "error_states": [],
+    "timings_ms": {
+      "validation": 1.4,
+      "classification": 26.0,
+      "form_agent": 3.4,
+      "document_agent": 16.0,
+      "image_agent": 16.7,
+      "contract_agent": 1.7,
+      "history": 0.0,
+      "consistency": 0.1,
+      "fraud": 0.0,
+      "arbiter": 0.2,
+      "citations": 0.0
+    }
+  },
+  {
+    "claim_id": "CLM-SYN-002",
+    "decision": "undetermined",
+    "route": "human_review",
+    "fraud_score": 0.0,
+    "fraud_risk": "unknown",
+    "fraud_signals": [],
+    "eligible_amount_eur": null,
+    "citations": [
+      "C-03",
+      "ev-form-attachments",
+      "ev-image-damage-front-bumper",
+      "ev-form-description"
+    ],
+    "confidence": 0.86,
+    "needs_human_review": true,
+    "explanation": "Preuves insuffisantes : devis de reparation absent ou illisible. Un element manquant n'est pas une preuve de fraude ; revue humaine requise. Aucun montant n'est estime.",
+    "reasons": [
+      "rule 6: incomplete evidence: devis de reparation absent ou illisible"
+    ],
+    "error_states": [
+      "needs_human_review"
+    ],
+    "timings_ms": {
+      "validation": 0.9,
+      "classification": 0.3,
+      "form_agent": 0.2,
+      "document_agent": 0.0,
+      "image_agent": 7.6,
+      "contract_agent": 3.5,
+      "history": 0.0,
+      "consistency": 0.1,
+      "fraud": 0.0,
+      "arbiter": 0.1,
+      "citations": 0.0
+    }
+  },
+  {
+    "claim_id": "CLM-SYN-003",
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_score": 1.0,
+    "fraud_risk": "high",
+    "fraud_signals": [
+      "quote_before_incident (+0.40): Le devis (2026-11-18) est date avant le sinistre (2026-11-25).",
+      "claimed_far_above_quote (+0.40): Montant reclame 9800 EUR = 5.3 x le devis (1850 EUR).",
+      "duplicate_photo (+0.30): Photo(s) deja utilisee(s) dans un dossier anterieur : CLM-SYN-001.",
+      "vague_description (+0.10): Description vague ou hesitante (alleged, overnight).",
+      "recent_policy (+0.10): Sinistre 177 jours apres le debut de la police."
+    ],
+    "eligible_amount_eur": null,
+    "citations": [
+      "C-01",
+      "C-04",
+      "ev-pdf-estimate-date",
+      "ev-form-incident-date",
+      "ev-form-claim-amount",
+      "ev-pdf-estimate-amount",
+      "ev-image-damage-left-side",
+      "ev-classify-incident-type",
+      "ev-form-description",
+      "ev-policy-period"
+    ],
+    "confidence": 0.6,
+    "needs_human_review": true,
+    "explanation": "Plusieurs incoherences relevees (score 1.00). Le dossier est transmis a l'equipe fraude pour verification ; un signal n'est pas une preuve de fraude.",
+    "reasons": [
+      "rule 4: fraud score 1.00 >= 0.5"
+    ],
+    "error_states": [
+      "needs_human_review"
+    ],
+    "timings_ms": {
+      "validation": 1.4,
+      "classification": 0.4,
+      "form_agent": 0.2,
+      "document_agent": 2.5,
+      "image_agent": 3.8,
+      "contract_agent": 1.2,
+      "history": 0.0,
+      "consistency": 0.1,
+      "fraud": 0.1,
+      "arbiter": 0.1,
+      "citations": 0.0
+    }
+  },
+  {
+    "claim_id": "CLM-SYN-004",
+    "decision": "not_covered",
+    "route": "automatic",
+    "fraud_score": 0.0,
+    "fraud_risk": "low",
+    "fraud_signals": [],
+    "eligible_amount_eur": null,
+    "citations": [
+      "C-02",
+      "ev-form-incident-type",
+      "ev-classify-incident-type",
+      "ev-policy-coverage"
+    ],
+    "confidence": 0.99,
+    "needs_human_review": false,
+    "explanation": "Le sinistre declare (mechanical failure) est exclu par la clause C-02. Non couvert.",
+    "reasons": [
+      "rule 3: 'mechanical_failure' is excluded by clause C-02"
+    ],
+    "error_states": [],
+    "timings_ms": {
+      "validation": 0.7,
+      "classification": 0.2,
+      "form_agent": 0.2,
+      "document_agent": 1.9,
+      "image_agent": 0.0,
+      "contract_agent": 1.2,
+      "history": 0.0,
+      "consistency": 0.1,
+      "fraud": 0.0,
+      "arbiter": 0.1,
+      "citations": 0.0
+    }
+  }
+]

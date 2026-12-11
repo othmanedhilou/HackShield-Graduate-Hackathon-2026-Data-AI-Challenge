@@ -1,0 +1,444 @@
+[
+  {
+    "claim_id": "HO-001",
+    "policy_id": "POL-HO-001",
+    "incident": {
+      "date": "2026-11-04",
+      "type": "collision",
+      "description": "Knt mstationni f marjane w wahed tomobile kant mblassya moraya rj3at marche arriere w drb parchoc lor w de4to"
+    },
+    "estimated_amount_eur": 912.0,
+    "attachments": [
+      "photos/dent_01.jpg",
+      "generated/HO-001-devis.pdf"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-002",
+    "policy_id": "POL-HO-003",
+    "incident": {
+      "date": "2026-11-07",
+      "type": "collision",
+      "description": "En sortant du parking souterrain, j'ai mal pris mon virage et j'ai frotté l'aile avant gauche contre un pilier. Il y a une longue rayure."
+    },
+    "estimated_amount_eur": 567.6,
+    "attachments": [
+      "photos/scratch_01.jpg",
+      "generated/HO-002-devis.pdf"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-003",
+    "policy_id": "POL-HO-002",
+    "incident": {
+      "date": "2026-11-09",
+      "type": "collision",
+      "description": "j’etais sur la route machft feu rouge w drbt tomobile 9odami j’ai casse mon pare-choc avant et le phare avant droit"
+    },
+    "estimated_amount_eur": 1590.0,
+    "attachments": [
+      "photos/broken_lamp_01.jpg",
+      "generated/HO-003-devis.pdf"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-004",
+    "policy_id": "POL-HO-002",
+    "incident": {
+      "date": "2026-11-12",
+      "type": "collision",
+      "description": "كنت مبلاصي في زنقة مزيرة و واحد الكاميو داز من حدايا و طير ريتروفيزور دليمن"
+    },
+    "estimated_amount_eur": 384.0,
+    "attachments": [
+      "photos/missing_part_01.jpg",
+      "generated/HO-004-devis.pdf"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-005",
+    "policy_id": "POL-HO-001",
+    "incident": {
+      "date": "2026-11-13",
+      "type": "collision",
+      "description": "jattendais au rond point et la voiture derriere ma pa vu, elle ma tapé par derriere et elle a enfoncé le coffre et le parchoc arriere."
+    },
+    "estimated_amount_eur": 2664.0,
+    "attachments": [
+      "photos/dent_02.jpg",
+      "generated/HO-005-devis.pdf"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-006",
+    "policy_id": "POL-HO-003",
+    "incident": {
+      "date": "2026-11-14",
+      "type": "collision",
+      "description": "I was parking at home and misjudged the distance, so the right rear door touched the low wall and got dented. The quote says 1,200 but I'm only asking for 1,000."
+    },
+    "estimated_amount_eur": 1000.0,
+    "attachments": [
+      "photos/dent_03.jpg",
+      "generated/HO-006-devis.pdf"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-007",
+    "policy_id": "POL-HO-008",
+    "incident": {
+      "date": "2026-11-21",
+      "type": "collision",
+      "description": "كنت داخلاً إلى محطة الوقود فاصطدمتُ بعمودٍ بمقدمة السيارة، فتشقق الواقي الأمامي وخُدش."
+    },
+    "estimated_amount_eur": 782.4,
+    "attachments": [
+      "photos/scratch_02.jpg",
+      "generated/HO-007-devis.pdf"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-008",
+    "policy_id": "POL-HO-007",
+    "incident": {
+      "date": "2026-11-16",
+      "type": "collision",
+      "description": "Knt f ta9ato3 w wahed treporteur jay bach ydor 3la lisser m3a dar mzayr bdik l7dida loraniya t9b parechoc l9odam w jaro kaml 7ta tar logo dyal tomobile"
+    },
+    "estimated_amount_eur": 1256.4,
+    "attachments": [
+      "photos/tear_01.jpg",
+      "generated/HO-008-devis.pdf"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-009",
+    "policy_id": "POL-HO-001",
+    "incident": {
+      "date": "2026-11-18",
+      "type": "collision",
+      "description": "Knt f l’autoroute tri9 mblokya w 4adi bchwiya 7ta freinat tomobile li 9odami w drbt parechoc l9odam 7ta daghet"
+    },
+    "estimated_amount_eur": 900.0,
+    "attachments": [
+      "photos/dent_04.jpg",
+      "generated/HO-009-devis.pdf"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-010",
+    "policy_id": "POL-HO-008",
+    "incident": {
+      "date": "2026-11-24",
+      "type": "collision",
+      "description": "En faisant marche arrière j'ai touché un plot doucement, ça a fait une petite rayure sur le pare-choc arrière."
+    },
+    "estimated_amount_eur": 228.0,
+    "attachments": [
+      "photos/scratch_03.jpg",
+      "generated/HO-010-devis.pdf"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-011",
+    "policy_id": "POL-HO-002",
+    "incident": {
+      "date": "2026-11-25",
+      "type": "collision",
+      "description": "Knt f tel3a w tomobile 3andi m7dora jit nblassiha w jerit lt7t d parechoc m3a trotoirre 7ta tar lplastic li lt7t"
+    },
+    "estimated_amount_eur": 1140.0,
+    "attachments": [
+      "photos/tear_02.jpg",
+      "generated/HO-011-devis.pdf"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-012",
+    "policy_id": "POL-HO-003",
+    "incident": {
+      "date": "2026-11-27",
+      "type": "collision",
+      "description": "كنت راجع مارشاريار و ضربت الطوموبيل مع الباب د الجاراج و تهرس ليا الضو اللور د ليسر"
+    },
+    "estimated_amount_eur": 259.2,
+    "attachments": [
+      "photos/broken_lamp_02.jpg",
+      "generated/HO-012-devis.pdf"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-013",
+    "policy_id": "POL-HO-001",
+    "incident": {
+      "date": "2026-11-19",
+      "type": "collision",
+      "description": "ds le parking un mec a ouvert sa porte trop fort et il a cogné ma porte avant gauche, ya une bosse. jai pas encore le devis du garage."
+    },
+    "estimated_amount_eur": 700.0,
+    "attachments": [
+      "photos/dent_05.jpg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-014",
+    "policy_id": "POL-HO-003",
+    "incident": {
+      "date": "2026-11-20",
+      "type": "collision",
+      "description": "I was stuck in traffic and bumped into the car in front at low speed, it scratched my front bumper. I've attached the garage quote, didn't get a chance to take pictures."
+    },
+    "estimated_amount_eur": 706.8,
+    "attachments": [
+      "generated/HO-014-devis.pdf"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-015",
+    "policy_id": "POL-HO-002",
+    "incident": {
+      "date": "2026-11-22",
+      "type": "collision",
+      "description": "كنتُ متوقفاً عند الإشارة، فاصطدمت بي سيارة من الخلف، فتضرر الواقي الخلفي لسيارتي."
+    },
+    "estimated_amount_eur": 1560.0,
+    "attachments": [
+      "photos/dent_06.jpg",
+      "generated/HO-015-devis.pdf"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-016",
+    "policy_id": "POL-HO-008",
+    "incident": {
+      "date": "2026-11-26",
+      "type": "collision",
+      "description": "Knt kharj mn parkin w jerit lor m3a koin dyal tonobile akhra  devis fih 1500 walakin talb 1800 floss taxi w depannage"
+    },
+    "estimated_amount_eur": 1800.0,
+    "attachments": [
+      "photos/scratch_04.jpg",
+      "generated/HO-016-devis.pdf"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-017",
+    "policy_id": "POL-HO-001",
+    "incident": {
+      "date": "2026-11-23",
+      "type": "collision",
+      "description": "Kont mblassi tomobile 9dam dar, mlli hbat l9it chi wa7ed jerha f l'aile l9dam limen w khlla lia wra9a fiha numero dyalo."
+    },
+    "estimated_amount_eur": 576.0,
+    "attachments": [
+      "photos/scratch_05.jpg",
+      "generated/HO-017-devis.pdf"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-018",
+    "policy_id": "POL-HO-003",
+    "incident": {
+      "date": "2026-11-28",
+      "type": "collision",
+      "description": "Dans le parking du supermarché, un chariot qui sert à ramasser les caddies a roulé tout seul et a rayé ma porte arrière gauche."
+    },
+    "estimated_amount_eur": 447.6,
+    "attachments": [
+      "generated/HO-018-photo.jpg",
+      "generated/HO-018-devis.pdf"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-019",
+    "policy_id": "POL-HO-002",
+    "incident": {
+      "date": "2026-11-29",
+      "type": "collision",
+      "description": "Knt ghadi f l’autoroute 7ta bda kharj dokhan mn lmotor w tomobile sektat wst tri9"
+    },
+    "estimated_amount_eur": 974.4,
+    "attachments": [
+      "generated/HO-019-devis.pdf"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-020",
+    "policy_id": "POL-HO-001",
+    "incident": {
+      "date": "2026-11-30",
+      "type": "collision",
+      "description": "كنت مبلاصي الطوموبيل فالباركينغ بالليل، و فالصباح لقيتها محروقة، شعلات العافية من تحت الكابو."
+    },
+    "estimated_amount_eur": 6500.0,
+    "attachments": [],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-021",
+    "policy_id": "POL-HO-007",
+    "incident": {
+      "date": "2026-12-01",
+      "type": "theft",
+      "description": "cette nuit qlq1 ma volé le retro gauche de ma voiture, elle était garé devant chez moi. jlai trouvé ce matin arraché"
+    },
+    "estimated_amount_eur": 392.4,
+    "attachments": [
+      "photos/missing_part_03.jpg",
+      "generated/HO-021-devis.pdf"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-022",
+    "policy_id": "POL-HO-001",
+    "incident": {
+      "date": "2026-11-17",
+      "type": "mechanical_failure",
+      "description": "The gearbox started making a grinding noise a few days ago and now the car won't shift gears at all, it's stuck. Had to leave it at the side of the road."
+    },
+    "estimated_amount_eur": 2571.6,
+    "attachments": [
+      "generated/HO-022-devis.pdf"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-023",
+    "policy_id": "POL-HO-005",
+    "incident": {
+      "date": "2026-11-03",
+      "type": "collision",
+      "description": "كانت سيارتي متوقفة في الموقف، فرجعت سيارة أخرى إلى الخلف واصطدمت بالواقي الخلفي، فانبعج."
+    },
+    "estimated_amount_eur": 914.4,
+    "attachments": [
+      "photos/dent_07.jpg",
+      "generated/HO-023-devis.pdf"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-024",
+    "policy_id": "POL-HO-004",
+    "incident": {
+      "date": "2026-11-11",
+      "type": "collision",
+      "description": "Kont mblassi tomobile f zen9a w wa7ed derri 3la bichklita daz 9rib bzaf w jer lbab l9oddam lisri b lguidon dyalo."
+    },
+    "estimated_amount_eur": 544.8,
+    "attachments": [
+      "photos/scratch_07.jpg",
+      "generated/HO-024-devis.pdf"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-025",
+    "policy_id": "POL-HO-002",
+    "incident": {
+      "date": "2026-11-20",
+      "type": "mechanical_failure",
+      "description": "Knt f tri9 7ta ch3lat lbola dyal skhoniya w tcoula lmotor 3ayt 3la depannage khass ytbdl lmotor kaml w nt3awd 7ta f floss depannage"
+    },
+    "estimated_amount_eur": 3150.0,
+    "attachments": [
+      "generated/HO-025-devis.pdf"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-026",
+    "policy_id": "POL-HO-003",
+    "incident": {
+      "date": "2026-11-22",
+      "type": "collision",
+      "description": "Au carrefour, une voiture n'a pas respecté la priorité et m'a percuté au niveau de la portière avant gauche. La portière est enfoncée."
+    },
+    "estimated_amount_eur": 2540.0,
+    "attachments": [
+      "photos/dent_08.jpg",
+      "generated/HO-026-devis.pdf"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-027",
+    "policy_id": "POL-HO-006",
+    "incident": {
+      "date": "2026-11-24",
+      "type": "collision",
+      "description": "Sba7 mli hbet l9it parechoc lor dente . Je crois que quelqu’un la frappe la nuit"
+    },
+    "estimated_amount_eur": 2064.0,
+    "attachments": [
+      "photos/dent_02.jpg",
+      "generated/HO-027-devis.pdf"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-028",
+    "policy_id": "POL-HO-001",
+    "incident": {
+      "date": "2026-11-26",
+      "type": "collision",
+      "description": "كنت فالخدمة خرجت كانلقى طوموبيل مجروحة من القدام يمكن شي حد قاسها و لكن ماعرفتش فوقاش"
+    },
+    "estimated_amount_eur": 1870.0,
+    "attachments": [
+      "photos/scratch_08.jpg",
+      "generated/HO-028-devis.pdf"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-029",
+    "policy_id": "POL-HO-006",
+    "incident": {
+      "date": "2026-11-29",
+      "type": "collision",
+      "description": "ds le rond point un scooter ma coupé la route et il a tapé mon parchoc avant, le plastique est déchiré."
+    },
+    "estimated_amount_eur": 1068.0,
+    "attachments": [
+      "photos/tear_03.jpg",
+      "generated/HO-029-devis.pdf"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-030",
+    "policy_id": "POL-HO-006",
+    "incident": {
+      "date": "2026-12-02",
+      "type": "collision",
+      "description": "I think someone reversed into my car in the parking lot, apparently it was a white car. There's a scratch on my right front door."
+    },
+    "estimated_amount_eur": 840.0,
+    "attachments": [
+      "photos/scratch_11.jpg",
+      "generated/HO-030-devis.pdf"
+    ],
+    "reported_by": "policyholder"
+  }
+]
